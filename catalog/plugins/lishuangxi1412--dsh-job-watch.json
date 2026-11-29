@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LISHUANGXI1412/dsh-job-watch",
+  "name": "dsh-job-watch",
+  "repository": "https://github.com/LISHUANGXI1412/dsh-job-watch",
+  "category": "session",
+  "description": {
+    "en": "Adds a Jobs tab that lists every background job across sessions with its live output rate, sparkline, progress and elapsed time, and marks as unseen the jobs nobody has looked at yet. Rates are measured from output bytes rather than network bytes, so a command that is silent is shown as measured evidence instead of a guess. Warns when a job stalls, when its output rate collapses relative to that job's own peak (a job that was never fast is not flagged), and when the estimated finish time is too long; thresholds are editable in Settings, automatic stopping is available but off by default, and a short notice is passed to the agent when a rule fires. Job labels are a single short line with the full command on demand.",
+    "zh": "新增「任务」页，跨会话列出全部后台任务及其实时输出速率、曲线、进度与耗时，并标记出还没有人看过的任务。速率按输出字节实测，而不是猜网络流量，因此「静默」是测出来的证据而不是推测。任务卡死、输出速率相对该任务自身峰值大幅下滑（从未快过的任务不会误报）、预估完成时间过长时会报警；阈值可在设置里调整，自动中止默认关闭，触发时会给 AI 发一条简短通知。任务名显示为单行短标签，完整命令按需展开。"
+  },
+  "added": "2026-11-29"
+}
