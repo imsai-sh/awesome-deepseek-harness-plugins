@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yangdw2024/dsh-silkline",
+  "name": "dsh-silkline",
+  "repository": "https://github.com/yangdw2024/dsh-silkline",
+  "category": "notify",
+  "description": {
+    "en": "Zero-install mobile PWA, concurrent desktop/mobile approval and user-question race, AES-256-GCM E2EE v2 transport, read-only workspace git diff review, and interactive IM cards (Bark, Telegram, Feishu, WeCom) for DeepSeek Harness.",
+    "zh": "面向 DeepSeek Harness 的免装 App 移动端 PWA、桌面与手机双端并发审批/提问竞速、AES-256-GCM 端到端加密传输、工作区只读 Git Diff 审阅及 Bark / Telegram / 飞书 / 企业微信双向交互卡片插件。"
+  },
+  "added": "2026-11-29"
+}
