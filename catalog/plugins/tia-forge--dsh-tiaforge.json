@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "tia-forge/dsh-tiaforge",
+  "name": "dsh-tiaforge",
+  "repository": "https://github.com/tia-forge/dsh-tiaforge",
+  "category": "tools",
+  "description": {
+    "en": "Brings Siemens TIA Portal into DeepSeek Harness: searches TIA documentation, generates and renders ladder logic, runs PLC programs in a cloud simulator, and - when the author's TiaLink gateway runs on a local Windows machine with TIA Portal V17-V21 - reads and writes project blocks, tags and hardware over MCP. The cloud tools need a free API key; project read/write needs the local gateway and a paid licence (commercial, by the same author).",
+    "zh": "把西门子 TIA Portal 接进 DeepSeek Harness：检索 TIA 文档、生成并渲染梯形图、在云端仿真器里跑 PLC 程序；当作者的 TiaLink 网关运行在本机 Windows（已装 TIA Portal V17–V21）上时，还能通过 MCP 读写工程块、变量表与硬件组态。云端工具需免费 API Key，工程读写需本机网关与付费许可（同一作者的商业软件）。"
+  },
+  "added": "2026-11-30"
+}
