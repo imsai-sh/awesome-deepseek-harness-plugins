@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "shawnkuku/aimrule-agent/aimrule",
+  "name": "AimRule",
+  "repository": "https://github.com/shawnkuku/aimrule-agent",
+  "category": "workflow",
+  "description": {
+    "en": "Human-in-the-loop business-rule workbench that turns policy text, chat logs, and source files into an editable nested rule canvas, with canvas history, reusable modules, deterministic tests, and Mermaid/YAML/test-case export.",
+    "zh": "人机协同的业务规则工作台：把政策条文、对话记录和源码转成可编辑的嵌套规则画布，支持画布历史、模块复用、确定性测试，以及 Mermaid/YAML/测试用例导出。"
+  },
+  "added": "2026-11-30"
+}
