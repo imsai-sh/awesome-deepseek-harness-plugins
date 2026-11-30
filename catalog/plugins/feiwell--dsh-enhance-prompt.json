@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "feiwell/dsh-enhance-prompt",
+  "name": "dsh-enhance-prompt",
+  "repository": "https://github.com/feiwell/dsh-enhance-prompt",
+  "category": "ui",
+  "description": {
+    "en": "Rewrites the composer draft in work, code, or design mode and restores the original on request.",
+    "zh": "在输入栏按办公、代码或设计模式改写草稿，并支持恢复原文。"
+  },
+  "added": "2026-11-30"
+}
