@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "vianvio/dsh-plugin-pro-tester",
+  "name": "dsh-plugin-pro-tester",
+  "repository": "https://github.com/vianvio/dsh-plugin-pro-tester",
+  "category": "dev",
+  "description": {
+    "en": "Evidence-first testing and test-suite governance plugin for DeepSeek Harness with 9 tester_* tools, 14 parallel probe strategies, runnable proof cases, fix-loop supervision, manual check adjudication, and coverage baseline tracking.",
+    "zh": "DeepSeek Harness 证据驱动测试与套件治理插件，提供 9 个 tester_* 工具与 14 个并行分析方向，支持可执行用例真跑、逐条修复监督、人工裁决、自动分批复核与覆盖率基线管理。"
+  },
+  "added": "2026-11-30"
+}
