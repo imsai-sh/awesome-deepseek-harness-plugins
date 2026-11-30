@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yangdw2024/omni-desktop-mcp",
+  "name": "omni-desktop-mcp",
+  "repository": "https://github.com/yangdw2024/omni-desktop-mcp",
+  "category": "tools",
+  "description": {
+    "en": "MCP server and DSH bundle for Windows desktop automation via 3 tools (desktop_observe, desktop_act, desktop_status): COM UIA tree diffs, PrintWindow background capture, RapidOCR/WinRT OCR, OpenCV icon template matching, Set-of-Mark grid clicks, Macro v2 playbooks, rich clipboard, Bearer auth, and JSONL audit logs (macOS/Linux experimental).",
+    "zh": "面向 Windows 桌面自动化的 MCP 服务器与 DSH 插件包，提供 3 个工具（desktop_observe、desktop_act、desktop_status）：COM UIA 树增量对比、PrintWindow 后台截屏、RapidOCR/WinRT 双引擎 OCR、OpenCV 图标模板匹配、SoM 网格点击、Macro v2 剧本、富剪贴板、Bearer 鉴权与 JSONL 审计日志（macOS/Linux 为实验性）。"
+  },
+  "added": "2026-11-30"
+}
