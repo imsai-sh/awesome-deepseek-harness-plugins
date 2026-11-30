@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lvmaoya/vimoe-glance",
+  "name": "vimoe-glance",
+  "repository": "https://github.com/lvmaoya/vimoe-glance",
+  "category": "ui",
+  "description": {
+    "en": "A floating panel opened with Option-V: day-based todos and an RSS reader, with bidirectional agent access through two tools.",
+    "zh": "按 ⌥V 呼出的浮窗：按天浏览的待办和 RSS 阅读器，通过两个工具与 agent 双向读写。"
+  },
+  "added": "2026-11-30"
+}
