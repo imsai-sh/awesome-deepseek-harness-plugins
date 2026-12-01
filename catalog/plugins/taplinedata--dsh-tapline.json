@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "TaplineData/dsh-tapline",
+  "name": "dsh-tapline",
+  "repository": "https://github.com/TaplineData/dsh-tapline",
+  "category": "tools",
+  "description": {
+    "en": "Adds a tapline search provider for the built-in web_search tool: it returns Brave Search results through the Tapline API (/v1/brave-search/search), selected with searchProvider: tapline. Also adds six tools for public data, tapline_youtube, tapline_google_maps, tapline_tiktok, tapline_instagram, tapline_x and tapline_linkedin; each takes one of that platform's GET endpoints and its params, and returns at most 20,000 characters. The key is read from TAPLINE_API_KEY or the credentials file; without a key the tools are not offered and web_search keeps its provider.",
+    "zh": "为内置 web_search 工具添加 tapline 搜索提供方：通过 Tapline API（/v1/brave-search/search）返回 Brave Search 结果，需设置 searchProvider: tapline 启用。另提供六个公开数据工具：tapline_youtube、tapline_google_maps、tapline_tiktok、tapline_instagram、tapline_x 与 tapline_linkedin；每个工具接收该平台的一个 GET 端点及其参数，最多返回 20,000 个字符。密钥从 TAPLINE_API_KEY 或凭据文件读取；未设置密钥时不提供这些工具，web_search 保持原有提供方。"
+  },
+  "added": "2026-12-01"
+}
