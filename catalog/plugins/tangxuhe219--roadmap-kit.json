@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "TangXuhe219/roadmap-kit",
+  "name": "roadmap-kit",
+  "repository": "https://github.com/TangXuhe219/roadmap-kit",
+  "category": "workflow",
+  "description": {
+    "en": "Roadmap-as-code for AI agents: one Markdown item per unit of work with declared write scopes, evidence-gated completion and a local kanban board, plus a DeepSeek Harness plugin with native roadmap tools, automatic touch/landing tracking and the bundled MCP server.",
+    "zh": "鎶婅矾绾垮浘褰撲唬鐮侊細姣忎釜宸ヤ綔鍗曞厓涓€涓?Markdown 鏉＄洰锛屽０鏄庡啓鍏ヨ寖鍥达紝瀹屾垚闇€瑕佸彲楠岃瘉璇佹嵁锛涜嚜甯︽湰鍦扮湅鏉匡紝骞舵彁渚?DeepSeek Harness 鎻掍欢锛堝師鐢熻矾绾垮浘宸ュ叿銆佽嚜鍔ㄨЕ纰?钀借处銆侀殢鍖?MCP server锛夈€?
+  },
+  "added": "2026-12-01"
+}
