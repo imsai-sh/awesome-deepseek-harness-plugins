@@ -6,7 +6,7 @@
   "category": "workflow",
   "description": {
     "en": "Roadmap-as-code for AI agents: one Markdown item per unit of work with declared write scopes, evidence-gated completion and a local kanban board, plus a DeepSeek Harness plugin with native roadmap tools, automatic touch/landing tracking and the bundled MCP server.",
-    "zh": "鎶婅矾绾垮浘褰撲唬鐮侊細姣忎釜宸ヤ綔鍗曞厓涓€涓?Markdown 鏉＄洰锛屽０鏄庡啓鍏ヨ寖鍥达紝瀹屾垚闇€瑕佸彲楠岃瘉璇佹嵁锛涜嚜甯︽湰鍦扮湅鏉匡紝骞舵彁渚?DeepSeek Harness 鎻掍欢锛堝師鐢熻矾绾垮浘宸ュ叿銆佽嚜鍔ㄨЕ纰?钀借处銆侀殢鍖?MCP server锛夈€?
+    "zh": "把路线图当代码：每个工作单元一个 Markdown 条目，声明写入范围，完成需要可验证证据；自带本地看板，并提供 DeepSeek Harness 插件（原生路线图工具、自动触碰/落账、随包 MCP server）。"
   },
   "added": "2026-12-01"
 }
