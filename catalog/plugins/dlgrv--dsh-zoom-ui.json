@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "dlgrv/dsh-zoom-ui",
+  "name": "dsh-zoom-ui",
+  "repository": "https://github.com/dlgrv/dsh-zoom-ui",
+  "category": "ui",
+  "description": {
+    "en": "Global UI zoom for the DeepSeek Harness web client: Cmd/Ctrl +/-/0, persisted across restarts.",
+    "zh": "全局缩放 DeepSeek Harness 网页客户端界面：Cmd/Ctrl +/-/0，缩放级别跨重启保持。"
+  },
+  "added": "2026-12-02"
+}
