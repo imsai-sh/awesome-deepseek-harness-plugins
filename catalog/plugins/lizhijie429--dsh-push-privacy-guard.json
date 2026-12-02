@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lizhijie429/dsh-push-privacy-guard",
+  "name": "dsh-push-privacy-guard",
+  "repository": "https://github.com/lizhijie429/dsh-push-privacy-guard",
+  "category": "tools",
+  "description": {
+    "en": "DSH plugin that scans the content a git commit, git push or gh repo sync would add for secrets, credentials, absolute paths and personal data before upload; unapproved findings require approval in the DSH approval panel, and approved items go into a masked whitelist.",
+    "zh": "DSH 插件：在 git commit、git push 或 gh repo sync 前扫描将要进入 git 的内容（密钥、凭据、绝对路径、个人信息）；未授权内容需通过 DSH 审批面板授权，授权项进入掩码白名单。"
+  },
+  "added": "2026-12-02"
+}
