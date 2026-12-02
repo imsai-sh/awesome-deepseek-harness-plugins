@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "write31bug/dsh-token-usage-board/plugin",
+  "name": "dsh-token-usage-board",
+  "repository": "https://github.com/write31bug/dsh-token-usage-board",
+  "category": "tools",
+  "description": {
+    "en": "Token usage dashboard plugin: splits cached and uncached tokens, estimates CNY cost from DeepSeek's official price list (peak/off-peak), and shows a heatmap with per-account and per-model breakdown, reading local session logs only.",
+    "zh": "Token 用量看板插件：拆分缓存与非缓存 Token，按 DeepSeek 官方价目估算人民币费用（区分高峰/空闲），并提供热力图与按账号、按模型的统计，只读本机会话日志。"
+  },
+  "added": "2026-12-02"
+}
