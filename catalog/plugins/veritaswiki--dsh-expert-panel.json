@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "veritaswiki/dsh-expert-panel",
+  "name": "dsh-expert-panel",
+  "repository": "https://github.com/veritaswiki/dsh-expert-panel",
+  "category": "workflow",
+  "description": {
+    "en": "Runs a fixed three-stage cross-model review — parallel read-only evidence, a cross-review round, then an optional arbiter that issues a dispatch — under a hard step and time budget that always returns a verdict. Ships no default roster; the panel must be configured before first use.",
+    "zh": "跑固定的三阶段跨模型评审：并行只读取证、交叉互审、可选终裁并下发指派单；带硬性步数与时长收口契约，必定给出裁决。仓库不预置任何阵容，首次使用需自行配置专家。"
+  },
+  "added": "2026-12-02"
+}
