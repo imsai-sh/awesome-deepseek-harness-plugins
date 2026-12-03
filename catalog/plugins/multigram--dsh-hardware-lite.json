@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "multigram/dsh-hardware-lite",
+  "name": "dsh-hardware-lite",
+  "repository": "https://github.com/multigram/dsh-hardware-lite",
+  "category": "tools",
+  "description": {
+    "en": "KiCad and hardware starter kit for DeepSeek Harness: bundles a 5-step hardware workflow skill plus native KiCad CLI tools for board inspection, ERC/DRC checks, and 3D or copper-layer previews.",
+    "zh": "面向 DeepSeek Harness 的 KiCad 与硬件入门插件：内置 5 步硬件设计工作流 Skill，并提供原生 KiCad CLI 工具，支持原理图/PCB 结构体检、ERC/DRC 校验与 3D/铜层预览渲染。"
+  },
+  "added": "2026-12-03"
+}
