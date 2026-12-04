@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/plugin.schema.json",
-  "id": "officesdk/officesdk-plugin-dsh/packages/dsh-adapter",
+  "id": "officesdk/officesdk-plugin/packages/dsh-adapter",
   "name": "OfficeSDK",
-  "repository": "https://github.com/officesdk/officesdk-plugin-dsh",
+  "repository": "https://github.com/officesdk/officesdk-plugin",
   "category": "tools",
   "description": {
     "en": "This plugin adds native Office editors to DeepSeek Harness. You and your AI agent can edit Word documents, Excel workbooks, and PowerPoint slide decks and review changes in place.",
