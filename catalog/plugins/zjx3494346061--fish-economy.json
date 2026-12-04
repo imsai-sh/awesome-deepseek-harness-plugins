@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zjx3494346061/fish-economy",
+  "name": "fish-economy",
+  "repository": "https://github.com/zjx3494346061/fish-economy",
+  "category": "tools",
+  "description": {
+    "en": "A whale-coin economy and progression plugin for DeepSeek Harness and AstrBot, with bookkeeping, shops, and progression.",
+    "zh": "鲸币经济/养成系统：带鲸币收支、记账、商店与养成进度的 DSH/AstrBot 插件。"
+  },
+  "added": "2026-12-04"
+}
