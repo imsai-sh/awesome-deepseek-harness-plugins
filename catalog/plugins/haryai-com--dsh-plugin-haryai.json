@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "haryai-com/dsh-plugin-haryai",
+  "name": "dsh-haryai",
+  "repository": "https://github.com/haryai-com/dsh-plugin-haryai",
+  "category": "tools",
+  "description": {
+    "en": "Adds video and image generation through HaryAI: Seedance for video, Seedream and Nano Banana for images. Tools: haryai_models, generate_video, generate_image. Files are saved to the session's workspace. Needs a HaryAI API key; generations are paid from the HaryAI balance.",
+    "zh": "通过 HaryAI 生成视频和图片：视频用 Seedance，图片用 Seedream 和 Nano Banana。提供 haryai_models、generate_video、generate_image 三个工具，生成的文件保存到会话工作区。需要 HaryAI API Key，生成费用从 HaryAI 余额扣除。"
+  },
+  "added": "2026-12-05"
+}
