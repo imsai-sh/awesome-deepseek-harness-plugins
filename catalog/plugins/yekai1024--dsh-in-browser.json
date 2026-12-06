@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yekai1024/dsh-in-browser",
+  "name": "dsh-in-browser",
+  "repository": "https://github.com/yekai1024/dsh-in-browser",
+  "category": "ui",
+  "description": {
+    "en": "Adds a DSH Web entry to the sidebar footer that opens the current DeepSeek Harness session in the system default browser. It reads the runtime web port and the Host short-lived authenticated URL automatically.",
+    "zh": "在侧边栏底部添加 DSH Web 入口，一键在系统默认浏览器中打开当前 DeepSeek Harness。自动获取运行时 Web 端口与短期认证链接，无需手动查端口或输入密钥。"
+  },
+  "added": "2026-12-06"
+}
