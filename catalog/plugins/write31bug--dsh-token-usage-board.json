@@ -1,6 +1,6 @@
 {
   "$schema": "../schema/plugin.schema.json",
-  "id": "write31bug/dsh-token-usage-board/plugin",
+  "id": "write31bug/dsh-token-usage-board",
   "name": "dsh-token-usage-board",
   "repository": "https://github.com/write31bug/dsh-token-usage-board",
   "category": "tools",
