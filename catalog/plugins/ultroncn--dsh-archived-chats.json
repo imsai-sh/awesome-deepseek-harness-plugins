@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Ultroncn/dsh-archived-chats",
+  "name": "dsh-archived-chats",
+  "repository": "https://github.com/Ultroncn/dsh-archived-chats",
+  "category": "session",
+  "description": {
+    "en": "Search archived and unarchived chats, preview conversations, manage tags and notes, archive by workspace, import and export ZIP backups, and inspect conversation lineage.",
+    "zh": "搜索已归档与未归档会话，预览会话内容，管理标签与备注，按工作区批量归档，导入导出 ZIP 备份，并查看会话谱系。"
+  },
+  "added": "2026-09-21"
+}
