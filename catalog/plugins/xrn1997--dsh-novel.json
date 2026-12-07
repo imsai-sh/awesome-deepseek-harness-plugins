@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xrn1997/dsh-novel",
+  "name": "dsh-novel",
+  "repository": "https://github.com/xrn1997/dsh-novel",
+  "category": "fun",
+  "description": {
+    "en": "Imports legado book sources, aggregates search across sources, keeps a bookshelf, reads with continuous scrolling, and exposes six novel tools to the AI assistant. Supports local EPUB import and text-to-speech.",
+    "zh": "导入 legado 书源、跨源聚合搜索、书架管理、连续滚动阅读，并向 AI 助手提供六个小说工具；另支持本地 EPUB 导入与听书。"
+  },
+  "added": "2026-12-07"
+}
