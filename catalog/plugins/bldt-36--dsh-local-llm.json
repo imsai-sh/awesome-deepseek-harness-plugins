@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "BLDT-36/dsh-local-llm",
+  "name": "dsh-local-llm",
+  "repository": "https://github.com/BLDT-36/dsh-local-llm",
+  "category": "tools",
+  "description": {
+    "en": "Bridges a local ollama instance into DeepSeek Harness as four tools: a status probe, image reading, code drafting and long-text summarisation. All inference stays on the machine, so these calls cost no API credit and send no image or log content off-host.",
+    "zh": "把本机 ollama 接成四个工具：状态探测、看图、出代码草稿、压缩长文本。全部推理在本机完成，不消耗 API 额度，也不把图片或日志内容发出去。"
+  },
+  "added": "2026-12-07"
+}
