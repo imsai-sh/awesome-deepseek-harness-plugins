@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "linhut/gongwen-skill",
+  "name": "gongwen-skill",
+  "repository": "https://github.com/linhut/gongwen-skill",
+  "category": "skill",
+  "description": {
+    "en": "GB/T 9704 official-document workflow for Chinese .docx files: generate templates for 27 document types, convert Markdown drafts into formatted documents, check and repair formatting item by item, revise content with native tracked changes and comments, and inject the letterhead, footer block and page numbers. The bundle exposes 32 CLI commands that the agent calls as python -m gongwen, with page margins, line spacing, fonts and issuing-office details configurable in Settings. The host needs Python 3.10+ and the dependencies in requirements.txt; the plugin opens no network and no database, and documents are processed locally. Published on npm as gongwen-skill.",
+    "zh": "面向中文 .docx 公文的 GB/T 9704 全流程处理：按 27 类文种生成模板、把 Markdown 草稿转成公文、逐项检查并修复格式、用 Word 原生修订与批注做内容优化，并注入版头、版记与页码。插件提供 32 个 CLI 命令，由 agent 以 python -m gongwen 调用；页边距、行距、字体与发文机关信息可在系统设置中配置。宿主机需 Python 3.10+ 与 requirements.txt 中的依赖；插件不联网、不建库，文档只在本机处理。已发布为 npm 包 gongwen-skill。"
+  },
+  "added": "2026-12-07"
+}
