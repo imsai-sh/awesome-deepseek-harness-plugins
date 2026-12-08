@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/plugin.schema.json",
-  "id": "LittleChenLiya/dsh-superagent",
-  "name": "dsh-superagent",
-  "repository": "https://github.com/LittleChenLiya/dsh-superagent",
+  "id": "LittleChenLiya/teamlead",
+  "name": "teamlead",
+  "repository": "https://github.com/LittleChenLiya/teamlead",
   "category": "workflow",
   "description": {
     "en": "Runs one goal as model-planned parallel subtasks and merges the reports into one answer. Run state is written to disk, so a host restart keeps the work and resume continues only the unfinished subtasks; call and token caps are enforced and the run's cost is printed.",
