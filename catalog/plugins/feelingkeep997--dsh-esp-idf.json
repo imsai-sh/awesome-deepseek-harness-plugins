@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "feelingkeep997/dsh-esp-idf",
+  "name": "dsh-esp-idf",
+  "repository": "https://github.com/feelingkeep997/dsh-esp-idf",
+  "category": "dev",
+  "description": {
+    "en": "Exposes ESP-IDF project creation, target selection, build, flash, serial monitor and clean operations as DeepSeek Harness agent tools and slash commands. Requires a local ESP-IDF installation.",
+    "zh": "把 ESP-IDF 工程新建、芯片型号设置、构建、烧录、串口监控与清理封装为 DeepSeek Harness 工具与斜杠命令，需要本机已安装 ESP-IDF。"
+  },
+  "added": "2026-12-09"
+}
