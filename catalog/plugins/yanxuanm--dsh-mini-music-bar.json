@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yanxuanm/dsh-mini-music-bar",
+  "name": "dsh-mini-music-bar",
+  "repository": "https://github.com/yanxuanm/dsh-mini-music-bar",
+  "category": "ui",
+  "description": {
+    "en": "Floating 100px grooved vinyl turntable, mini music controller, and center-anchored karaoke desktop lyrics bar for DeepSeek Harness Web on macOS (Apple Music & Spotify).",
+    "zh": "适用于 macOS 的 DeepSeek Harness Web 悬浮黑胶转盘迷你音乐控制器与居中卡拉 OK 桌面歌词条，支持联动本机 Apple Music 与 Spotify。"
+  },
+  "added": "2026-12-10"
+}
