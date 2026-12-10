@@ -3,7 +3,7 @@
   "id": "mahmadali91/dsh-google-workspace",
   "name": "dsh-google-workspace",
   "repository": "https://github.com/mahmadali91/dsh-google-workspace",
-  "category": "productivity",
+  "category": "tools",
   "description": {
     "en": "Google Workspace tools for DeepSeek Harness agents: 23 tools over the Google REST APIs for Docs, Sheets, Drive files, Gmail, Calendar, Google Tasks and Contacts. The plugin runs its own OAuth sign-in inside the harness (loopback redirect with PKCE, no MCP server or relay), stores the refresh token as a credentials record and refreshes access tokens itself; each user supplies their own Google Cloud OAuth client (Desktop app) and enables the required APIs. Publishing to npm as dsh-google-workspace; tests cover the OAuth flow and every tool against a stubbed API; no runtime dependencies, Node >= 20, MIT.",
     "zh": "为 DeepSeek Harness Agent 提供 Google Workspace 工具：基于 Google REST API 的 23 个工具，覆盖 Docs、Sheets、Drive 文件、Gmail、日历、Google Tasks 与通讯录。插件在宿主进程内完成 OAuth 登录（本地回环重定向 + PKCE，无需 MCP 服务或中转），刷新令牌以 credentials 记录保存并自行续期；每位用户使用自己的 Google Cloud OAuth 客户端（桌面应用）并启用对应 API。已发布到 npm（dsh-google-workspace）；测试覆盖 OAuth 流程与全部工具（对模拟 API）；无运行时依赖，Node >= 20，MIT。"
