@@ -5,8 +5,8 @@
   "repository": "https://github.com/Frank-Fan-1058/dsh-document-view",
   "category": "ui",
   "description": {
-    "en": "A DeepSeek Harness bundle that adds a split document view: the opened document stays in the center while the current conversation remains visible on the right. It provides a per-session toggle, a resizable divider with keyboard support, an optional auto-enter setting, three layout presets, and a Document/Chat switch for narrow windows. Only the window layout changes; editing, saving and preview continue to use the host's native document and Office viewers.",
-    "zh": "为 DeepSeek Harness 增加分栏文档视图的 bundle：打开的文档居中显示，当前会话保留在右侧。支持按会话保存的开关、可拖动并支持键盘调节的分隔线、可选的自动进入设置、三种布局预设，以及窄窗口下的「文档 / 对话」切换。仅调整窗口布局，编辑、保存与预览继续沿用宿主原生文档与 Office 查看器。"
+    "en": "A split document view for DeepSeek Harness: the document stays centered while the conversation stays on the right. Select text in Word / PDF / PowerPoint to strike it out or leave a comment; the review panel lists every mark by page and sends the whole review to the AI as one structured message. After the agent edits the file, each changed span is highlighted in green, so you can see what moved. Markdown and Word text can be edited in place in the plugin's own editors (Word opens as a page view with font, size, colour, highlight, undo/redo and zoom; Ctrl+S writes back to disk), and Excel cells can be annotated. Also: a resizable divider, three layout presets, and a Document/Chat switch in narrow windows — saved per session. No network requests, no bundled Office engine, no credentials. Verified on DSH 0.2.2-rc.5.",
+    "zh": "为 DeepSeek Harness 增加分栏文档视图：文档居中、对话在右。可在 Word / PDF / PPT 页面里选中文字加「删除线」或「批注意见」，汇总面板按页列出，一键把整份清单作为一条结构化消息发给右侧 AI；AI 改完文件后，被改动的文字自动标绿，一眼看出改了哪里。Markdown 与 Word 文字可用插件自带的编辑器就地修改（Word 为页面视图，支持字体、字号、颜色、高亮、撤销/重做与缩放，Ctrl+S 写回磁盘），Excel 支持单元格批注。另有可拖动分隔线、三种布局预设、窄窗口下的「文档 / 对话」切换，开关与比例按会话保存。不发网络请求、不打包 Office 引擎、不含凭据。已在 DSH 0.2.2-rc.5 上验证。"
   },
   "added": "2026-11-15"
 }
