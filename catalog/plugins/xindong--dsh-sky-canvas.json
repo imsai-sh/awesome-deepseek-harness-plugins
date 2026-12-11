@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xindong/dsh-sky-canvas",
+  "name": "dsh-sky-canvas",
+  "repository": "https://github.com/xindong/dsh-sky-canvas",
+  "category": "ui",
+  "description": {
+    "en": "Organize media and notes on an infinite canvas, share selected nodes with your DeepSeek Harness agent, and place the results back on the board.",
+    "zh": "在无限画布上组织素材和便签，把选中节点作为 DSH Agent 的上下文，并将结果放回画布。"
+  },
+  "added": "2026-12-11"
+}
