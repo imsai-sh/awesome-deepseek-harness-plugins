@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "EoLW/dsh-selection-explainer",
+  "name": "dsh-selection-explainer",
+  "repository": "https://github.com/EoLW/dsh-selection-explainer",
+  "category": "ui",
+  "description": {
+    "en": "Explains any text selected in a DSH conversation in a small floating card, in context. The card follows the selection, can be pinned and dragged, keeps a per-card prompt preset and model. Sends no message and writes nothing to the session.",
+    "zh": "在 DSH 会话里选中一段文字，就地弹出小卡片结合上下文解释。卡片跟随选区，可钉住拖动，支持自定义提问预设与单独选模型；不发消息、不写会话。"
+  },
+  "added": "2026-12-08"
+}
