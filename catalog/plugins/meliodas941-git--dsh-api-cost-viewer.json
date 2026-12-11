@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Meliodas941-git/dsh-api-cost-viewer",
+  "name": "dsh-api-cost-viewer",
+  "repository": "https://github.com/Meliodas941-git/dsh-api-cost-viewer",
+  "category": "tools",
+  "description": {
+    "en": "A DSH settings-page plugin that converts token usage from free APIs and local models into equivalent paid-API cost, and estimates local model electricity expense.",
+    "zh": "一个 DSH 设置页插件，把免费 API 和本地模型消耗的 token 换算成等效的付费 API 费用，并估算本地模型的电费。"
+  },
+  "added": "2026-12-09"
+}
