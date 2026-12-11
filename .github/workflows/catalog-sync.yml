@@ -1,0 +1,156 @@
+# Pushes catalog/plugins/*.json and the catalog/categories.json list to the
+# production Worker (POST /api/v1/catalog/sync) and refreshes the README
+# projections from the live catalog API. Categories travel as data in that request,
+# so a category change ships from this repository without a Worker redeploy.
+#
+# It also owns the `assets` branch, which holds nothing but the README hero
+# screenshot (homepage.png). That branch is never merged and has no history worth
+# keeping: each refresh force-pushes a fresh parentless commit, so old screenshots
+# become unreachable rather than accumulating in everyone's clone. Do not add files
+# to it or base work on it.
+#
+# First-rollout runbook (one-time, BEFORE this workflow can go green):
+#   1. Deploy the Worker (source: imsai-sh/dsh-1024store) so /api/v1/catalog/sync
+#      and /api/v1/registry exist.
+#   2. Set CATALOG_SYNC_TOKEN on the Worker (wrangler secret put CATALOG_SYNC_TOKEN,
+#      run from the dsh-1024store checkout) AND as a repository Actions secret here
+#      with the same value. Rotating it is a coordinated two-repo change.
+#   3. Run this workflow via workflow_dispatch (or wait for the next trigger).
+#   The sync step retries for up to ~10 minutes, so a run racing a Worker deploy
+#   normally self-heals; a run started before the secrets exist must be re-run.
+#
+# Branch protection: the final step pushes README commits to main over SSH,
+# authenticated by a write deploy key (repository secret CATALOG_DEPLOY_KEY).
+# Personal-account rulesets cannot list the GitHub Actions app as a bypass
+# actor, so the ruleset's bypass list must include "Deploy keys" instead —
+# see CONTRIBUTING.md "Repository owners must protect main".
+name: Catalog sync
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog/plugins/**'
+      - 'catalog/categories.json'
+  schedule:
+    - cron: '15 5 * * *'
+  workflow_dispatch:
+    inputs:
+      refresh_screenshot:
+        description: 'Republish the homepage screenshot even when the catalog is unchanged (use after a site redesign)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      # With ssh-key set, checkout rewrites origin to the SSH URL, so the final
+      # git push authenticates as the write deploy key ("Deploy keys" is on the
+      # main ruleset's bypass list). When the secret is absent, checkout falls
+      # back to the default token and the README push step fails fast below.
+      - uses: actions/checkout@v4
+        with:
+          ssh-key: ${{ secrets.CATALOG_DEPLOY_KEY }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Sync catalog entries to the D1 catalog
+        env:
+          CATALOG_SYNC_TOKEN: ${{ secrets.CATALOG_SYNC_TOKEN }}
+        run: |
+          if [ -z "$CATALOG_SYNC_TOKEN" ]; then
+            echo "::error::The CATALOG_SYNC_TOKEN repository secret is not configured. Catalog entries were NOT synced to production. Create the secret with the Worker's CATALOG_SYNC_TOKEN value."
+            exit 1
+          fi
+          # Retry with backoff: the Worker is deployed manually from the dsh-1024store
+          # repository, so this run may race a deploy that is still rolling out (or,
+          # on first rollout, land before the Worker or its secret exists). The
+          # endpoint is an idempotent upsert reconciliation, so retries are safe.
+          for attempt in $(seq 1 20); do
+            if npm run catalog:sync; then
+              exit 0
+            fi
+            echo "Catalog sync attempt ${attempt} failed; retrying in 30s (a Worker deploy may still be rolling out)."
+            sleep 30
+          done
+          echo "::error::Catalog sync failed after 20 attempts."
+          exit 1
+      - name: Rebuild the README projections from the catalog API
+        run: npm run readme:build
+      - name: Detect whether the projections changed
+        id: projections
+        run: |
+          if git diff --quiet -- README.md catalog/README.md; then
+            echo "README projections are already current; nothing to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      # Runs before the README push so the new ?v= URL already resolves to the new
+      # image. The screenshot is published as a single parentless commit that force
+      # replaces the `assets` branch: the previous blob becomes unreachable instead of
+      # accumulating, so republishing it on every catalog change never grows the clone.
+      # A redesign that does not touch the catalog leaves the URL (and therefore the
+      # camo-cached image) unchanged, so `refresh_screenshot` republishes on demand;
+      # readers pick it up on the next catalog change.
+      # Cosmetic by nature — a site outage must not block the catalog README, so this
+      # step is allowed to fail without failing the job (the previous screenshot simply
+      # stays up, and capture-homepage.mjs refuses to publish a blank capture).
+      - name: Refresh the homepage screenshot on the assets branch
+        if: steps.projections.outputs.changed == 'true' || inputs.refresh_screenshot
+        continue-on-error: true
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: |
+          # The runner ships no CJK font, so without this every Chinese glyph renders as
+          # a tofu box — including the plugin descriptions that show up in both locales.
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          node scripts/capture-homepage.mjs --out "$RUNNER_TEMP/homepage.zh.png" --lang zh-CN
+          node scripts/capture-homepage.mjs --out "$RUNNER_TEMP/homepage.en.png" --lang en-US
+          zh="$(git hash-object -w "$RUNNER_TEMP/homepage.zh.png")"
+          en="$(git hash-object -w "$RUNNER_TEMP/homepage.en.png")"
+          # git mktree requires entries in name order: "homepage.en.png" < "homepage.zh.png".
+          tree="$(printf '100644 blob %s\thomepage.en.png\n100644 blob %s\thomepage.zh.png\n' "$en" "$zh" | git mktree)"
+          commit="$(git commit-tree "$tree" -m 'chore: refresh homepage screenshots')"
+          git push --force origin "${commit}:refs/heads/assets"
+      - name: Commit refreshed README projections
+        if: steps.projections.outputs.changed == 'true'
+        env:
+          HAS_DEPLOY_KEY: ${{ secrets.CATALOG_DEPLOY_KEY != '' }}
+        run: |
+          if [ "$HAS_DEPLOY_KEY" != "true" ]; then
+            echo "::error::README projections changed but the CATALOG_DEPLOY_KEY repository secret is not configured, so the push to main would be rejected by branch protection. Add a write deploy key and store its private key as CATALOG_DEPLOY_KEY."
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md catalog/README.md
+          git commit -m "docs: refresh catalog readme"
+          # main may have advanced while this run was installing/syncing (for
+          # example an auto-merged plugin PR). Rebase and retry instead of failing
+          # on a non-fast-forward push; rebase conflicts cannot occur because this
+          # bot is the only writer of the generated README files and runs are
+          # serialized by the catalog-sync concurrency group.
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "git push attempt ${attempt} rejected; rebasing onto the latest main and retrying."
+            git pull --rebase origin main
+          done
+          git push

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yangdw2024/gaussian-dsh-plugin",
+  "name": "gaussian-dsh-plugin",
+  "repository": "https://github.com/yangdw2024/gaussian-dsh-plugin",
+  "category": "tools",
+  "description": {
+    "en": "DSH plugin for Gaussian 16 computational chemistry: SMILES-to-3D generation, input file setup, serial job management, output parsing, and Multiwfn/VMD post-processing (orbitals, ESP, RDG).",
+    "zh": "Gaussian 16 计算化学辅助插件：支持 SMILES 转 3D 建模、输入文件生成、串行任务管理、输出日志解析，以及 Multiwfn/VMD 后处理（轨道、静电势 ESP、RDG 弱相互作用出图）。"
+  },
+  "added": "2026-11-30"
+}

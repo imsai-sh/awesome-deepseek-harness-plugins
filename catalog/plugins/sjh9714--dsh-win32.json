@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "sjh9714/dsh-win32",
+  "name": "dsh-win32",
+  "repository": "https://github.com/sjh9714/dsh-win32",
+  "category": "tools",
+  "description": {
+    "en": "Provides native Windows shell and Workspace Write sandbox presets for DSH without WSL. Sandboxed sessions use busybox-w32 and unrestricted sessions use Git Bash. Includes legacy text decoding and setup diagnostics.",
+    "zh": "为 DSH 提供无需 WSL 的原生 Windows shell 与 Workspace Write 沙箱预设。沙箱会话使用 busybox-w32，非受限会话使用 Git Bash，并提供旧编码读取与安装诊断。"
+  },
+  "added": "2026-08-18"
+}

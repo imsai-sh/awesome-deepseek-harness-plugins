@@ -1,0 +1,104 @@
+name: Plugin submission review
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+concurrency:
+  group: plugin-submission-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  static-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      # GitHub Actions requires pull-request write access for PR issue comments.
+      # The trusted reviewer only calls comment endpoints; it never updates PR state.
+      pull-requests: write
+    outputs:
+      # auto-merge | manual-review | rejected — decided by the trusted reviewer.
+      verdict: ${{ steps.review.outputs.verdict }}
+    steps:
+      - name: Check out trusted reviewer
+        uses: actions/checkout@v4
+        with:
+          # The base BRANCH, not the event's base.sha. base.sha is frozen at the
+          # revision main had when the pull request was opened, and reopening
+          # does not refresh it — pinning to it means a fix to this reviewer can
+          # never reach a pull request that was opened before the fix landed.
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: reviewer
+          persist-credentials: false
+      - name: Check out submitted files as data
+        uses: actions/checkout@v4
+        with:
+          # checkout's fork guard exists to stop pull_request_target workflows
+          # from RUNNING fork code in a trusted context. This job never executes
+          # anything from this checkout: every script comes from the base-branch
+          # "reviewer" checkout above, this path is only parsed as data, and
+          # persist-credentials is off. Removing this opt-in makes every fork PR
+          # fail here, before the reviewer can run or comment.
+          allow-unsafe-pr-checkout: true
+          repository: ${{ github.event.pull_request.head.repo.full_name }}
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: submission
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check submitted files and DeepSeek Harness plugin manifest
+        id: review
+        run: node reviewer/scripts/review-plugin-submission.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PLUGIN_REVIEW_REPOSITORY: ${{ github.repository }}
+          PLUGIN_REVIEW_PULL_NUMBER: ${{ github.event.pull_request.number }}
+          PLUGIN_REVIEW_ROOT: ${{ github.workspace }}/submission
+
+  merge:
+    needs: static-review
+    # Only the single-new-entry fast path is merged automatically. Modification
+    # and deletion PRs pass static review with verdict=manual-review and MUST be
+    # merged by a maintainer by hand.
+    if: ${{ !github.event.pull_request.draft && needs.static-review.outputs.verdict == 'auto-merge' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Check out trusted merger
+        uses: actions/checkout@v4
+        with:
+          # Same reasoning as the reviewer checkout above: always the latest
+          # trusted revision of the base branch, never the frozen base.sha.
+          ref: ${{ github.event.pull_request.base.ref }}
+          path: reviewer
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Squash-merge the validated head
+        run: node reviewer/scripts/merge-plugin-submission.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PLUGIN_REVIEW_REPOSITORY: ${{ github.repository }}
+          PLUGIN_REVIEW_PULL_NUMBER: ${{ github.event.pull_request.number }}
+          PLUGIN_REVIEW_EXPECTED_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PLUGIN_REVIEW_EXPECTED_BASE_REF: main
+      # Pushes made with the default GITHUB_TOKEN never fire other workflows'
+      # push triggers (GitHub's recursion guard), so the squash merge above
+      # does NOT start catalog-sync by itself. workflow_dispatch is exempt from
+      # that guard — chain the sync explicitly so every auto-merged submission
+      # reaches D1 and the README without waiting for the daily cron.
+      - name: Chain catalog sync after the merge
+        run: gh workflow run catalog-sync.yml --repo "$GH_REPO"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

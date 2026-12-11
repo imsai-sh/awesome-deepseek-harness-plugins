@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "publora-team/dsh-publora",
+  "name": "dsh-publora",
+  "repository": "https://github.com/publora-team/dsh-publora",
+  "category": "tools",
+  "description": {
+    "en": "Publora for DeepSeek Harness: draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram through the Publora MCP server. Includes 9 skills: posting for X, LinkedIn, Instagram, Threads, TikTok, Bluesky and Telegram, cross-posting, and LinkedIn analytics. Needs a Publora API key in PUBLORA_API_KEY.",
+    "zh": "DeepSeek Harness 的 Publora 插件：通过 Publora MCP 服务器起草、定时和发布帖子到 LinkedIn、X、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、Mastodon 和 Telegram。包含 9 个技能：X、LinkedIn、Instagram、Threads、TikTok、Bluesky 和 Telegram 的发帖技能，跨平台发帖，以及 LinkedIn 数据分析。需要在 PUBLORA_API_KEY 中设置 Publora API 密钥。"
+  },
+  "added": "2026-11-30"
+}

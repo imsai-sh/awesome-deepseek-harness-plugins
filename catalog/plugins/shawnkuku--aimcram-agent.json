@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "shawnkuku/aimcram-agent",
+  "name": "aimcram-agent",
+  "repository": "https://github.com/shawnkuku/aimcram-agent",
+  "category": "tools",
+  "description": {
+    "en": "DeepSeek Harness plugin and CLI that turn documents, images, or a topic into a validated kshare-pack study library importable into AimCram.",
+    "zh": "DeepSeek Harness 插件与 CLI：把文档、图片或主题生成为可校验、可导入 AimCram 的学习库包。"
+  },
+  "added": "2026-11-30"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "welsione/dsh-mmx-bridge",
+  "name": "dsh-mmx-bridge",
+  "repository": "https://github.com/welsione/dsh-mmx-bridge",
+  "category": "tools",
+  "description": {
+    "en": "Adds vision to text-only models: the mmx_bridge describe action and the optional read_image takeover transcribe images into text via the MiniMax VLM, alongside image, video, speech, music and cover generation plus search and quota actions; a built-in client bundle renders inline audio/video players and a settings-page management card in the Web GUI.",
+    "zh": "为纯文本模型添加视觉能力：mmx_bridge 的 describe 动作与可选 read_image 接管通过 MiniMax VLM 把图片转写为文字描述，同时提供 image、video、speech、music、cover 生成与 search、quota 动作；内置客户端增强在 Web 界面渲染内联音视频播放器与设置页管理卡片。"
+  },
+  "added": "2026-08-18"
+}

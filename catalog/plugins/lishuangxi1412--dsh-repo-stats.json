@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LISHUANGXI1412/dsh-repo-stats",
+  "name": "dsh-repo-stats",
+  "repository": "https://github.com/LISHUANGXI1412/dsh-repo-stats",
+  "category": "dev",
+  "description": {
+    "en": "A data tab for the packages you maintain: npm weekly and monthly downloads plus GitHub stars, forks and the 14-day views and clones traffic. Finds candidates from the profile's installed bundles and from linked local directories, resolved through their manifests rather than by guessing name prefixes, and keeps a manual tracked list you can edit in the panel. npm, GitHub and traffic report independently, so one failing source never hides the others. Requests go out directly without the environment proxy, so a recycled local proxy cannot break the panel, and traffic failures explain whether gh is missing, not logged in, or lacks push access to the repository.",
+    "zh": "「数据」页展示自己维护的包：npm 周下载与月下载，以及 GitHub 星标、fork 和近 14 天访问/克隆流量。候选对象来自 profile 里已安装的 bundle 与本地 link 目录，通过读取各自 manifest 解析，而不是靠名字前缀猜；面板里还能手工维护跟踪列表。npm、GitHub、流量三项独立报状态，一个源失败不会掩盖其它两个。请求走直连、不依赖环境代理，本地代理被回收也不会导致面板空白；流量失败会区分是没装 gh、没登录，还是当前账号对该仓库没有 push 权限。"
+  },
+  "added": "2026-11-29"
+}

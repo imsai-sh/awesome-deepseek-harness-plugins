@@ -1,0 +1,26 @@
+{
+  "name": "awesome-deepseek-harness-plugins",
+  "version": "0.5.0",
+  "private": true,
+  "license": "MIT",
+  "homepage": "https://deepseek1024.com/",
+  "type": "module",
+  "packageManager": "npm@11.16.0",
+  "scripts": {
+    "plugin:review": "node scripts/review-plugin-submission.mjs",
+    "catalog:sync": "node scripts/sync-catalog.mjs",
+    "readme:build": "node scripts/build-readme.mjs",
+    "readme:check": "node scripts/build-readme.mjs --check",
+    "test:plugin-review": "node --test scripts/review-plugin-submission.test.mjs",
+    "test:plugin-merge": "node --test scripts/merge-plugin-submission.test.mjs",
+    "test:submit-skill": "node --test scripts/submit-dsh-plugin-skill.test.mjs",
+    "test:catalog-sync": "node --test scripts/sync-catalog.test.mjs",
+    "test:readme-build": "node --test scripts/build-readme.test.mjs",
+    "test:capture-homepage": "node --test scripts/capture-homepage.test.mjs",
+    "test": "npm run test:plugin-review && npm run test:plugin-merge && npm run test:submit-skill && npm run test:catalog-sync && npm run test:readme-build && npm run test:capture-homepage"
+  },
+  "engines": {
+    "node": ">=22",
+    "npm": ">=10"
+  }
+}

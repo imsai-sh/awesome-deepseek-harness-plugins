@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LISHUANGXI1412/dsh-skill-kit",
+  "name": "dsh-skill-kit",
+  "repository": "https://github.com/LISHUANGXI1412/dsh-skill-kit",
+  "category": "skill",
+  "description": {
+    "en": "A skill workbench. It generates a complete, lint-clean skill bundle from a structured spec (name, description, ordered procedure, optional references and scripts) with a dry run by default and an atomic write on confirm, so the generated skill already passes its own linter. It lints a skill or a whole directory and only treats files that really are skills as skills, counting ordinary Markdown as skipped instead of reporting invented errors. It also adds a skill loader beside the composer: pick a skill from the dropdown and its prompt is inserted into the input at the cursor, preserving what you already typed and never sending the message for you. Ships a skill-authoring skill documenting the description, progressive disclosure and self-check rules.",
+    "zh": "技能工作台。可用结构化规格（名称、描述、有序步骤、可选 references 与 scripts）生成一套完整且能通过自检的技能包：默认只做 dry-run，确认后才原子写入，产出的技能本身就能过 lint。可校验单个技能或整个目录，只把真正的技能当技能检查，普通 Markdown 记为跳过，而不是报一堆并不存在的错误。还在输入框旁加了技能加载器：从下拉框选一个技能，提示词会插入到光标处，保留你已经写的草稿，绝不替你发送消息。随包附带一份「如何写高质量技能」的 skill-authoring 技能，讲清描述写法、渐进披露与自查清单。"
+  },
+  "added": "2026-11-29"
+}

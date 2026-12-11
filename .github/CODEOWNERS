@@ -1,0 +1,9 @@
+# Catalog schema, category definitions, automation, and the submission spec
+# (which must stay in lockstep with skills/submit-dsh-plugin) require owner review.
+/catalog/categories.json @imsai-sh
+/catalog/schema/ @imsai-sh
+/scripts/ @imsai-sh
+/skills/ @imsai-sh
+/CONTRIBUTING.md @imsai-sh
+/.github/workflows/ @imsai-sh
+/.github/PULL_REQUEST_TEMPLATE.md @imsai-sh

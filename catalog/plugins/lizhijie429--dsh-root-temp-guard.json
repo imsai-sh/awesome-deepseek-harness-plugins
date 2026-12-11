@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lizhijie429/dsh-root-temp-guard",
+  "name": "dsh-root-temp-guard",
+  "repository": "https://github.com/lizhijie429/dsh-root-temp-guard",
+  "category": "tools",
+  "description": {
+    "en": "Host plugin that blocks tool calls creating temporary files or directories in the workspace root, checks the resolved write target, sweeps new root-level temp entries into tmp/_quarantine at turn end, and provides a graphical settings page that saves live. The workspace root follows the session.",
+    "zh": "宿主插件：拦截在仓库根目录创建临时文件/目录的工具调用，并在已解析写入目标层复查；回合结束时把新增的根目录临时项移入 tmp/_quarantine，并提供保存即生效的图形化设置页。工作区根跟随会话。"
+  },
+  "added": "2026-12-02"
+}

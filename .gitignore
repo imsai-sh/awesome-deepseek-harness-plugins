@@ -1,0 +1,14 @@
+node_modules/
+.dev.vars*
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.local
+*.log
+*.cpuprofile
+.DS_Store
+/apps/web/dist
+/apps/web/.wrangler
+apps/web/tsconfig.app.tsbuildinfo
+apps/web/tsconfig.worker.tsbuildinfo
