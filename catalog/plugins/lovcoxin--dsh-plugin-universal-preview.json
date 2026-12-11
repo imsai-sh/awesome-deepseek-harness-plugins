@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lovcoxin/dsh-plugin-universal-preview",
+  "name": "dsh-plugin-universal-preview",
+  "repository": "https://github.com/lovcoxin/dsh-plugin-universal-preview",
+  "category": "ui",
+  "description": {
+    "en": "Adds right-sidebar previews for legacy-encoded text (GBK/GB18030, UTF-16), arbitrary binary files as a read-only hex view, and font files with a specimen layout.",
+    "zh": "为右侧栏「文件预览」补上三类只读视图：老编码文本（GBK/GB18030、UTF-16）、任意二进制文件的十六进制视图、字体试排。"
+  },
+  "added": "2026-12-05"
+}
