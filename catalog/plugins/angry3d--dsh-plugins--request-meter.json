@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Angry3D/dsh-plugins/request-meter",
+  "name": "request-meter",
+  "repository": "https://github.com/Angry3D/dsh-plugins",
+  "category": "ui",
+  "description": {
+    "en": "Shows each model request's first-chunk latency and total time in a pill under the composer, and the ten most recent requests with their output speed when the pill is opened. While idle it shows the median first-chunk of those ten. The readings are folded from the session's own events: no extra model calls, and nothing written to the session log.",
+    "zh": "在输入框下方用一枚胶囊显示每次模型请求的首字耗时与总用时，点开可看最近十次请求及其输出速度；空闲时显示这十次的中位首字。读数从会话自身的事件折叠得出，不额外调用模型，也不写会话日志。"
+  },
+  "added": "2026-12-12"
+}
