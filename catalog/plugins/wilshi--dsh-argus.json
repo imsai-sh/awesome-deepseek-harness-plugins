@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "WilShi/dsh-argus",
+  "name": "dsh-argus",
+  "repository": "https://github.com/WilShi/dsh-argus",
+  "category": "tools",
+  "description": {
+    "en": "Integrates the Argus Windows task manager into DeepSeek Harness: a sidebar panel with live system readings, process, history and services views from the local Argus engine over its official MCP bridge, agent diagnostic tools, and confirmation-gated process operations. Windows only.",
+    "zh": "将 Argus Windows 任务管理器接入 DeepSeek Harness：侧栏面板通过官方 MCP 桥接展示本机 Argus 引擎的实时系统读数、进程、历史与服务视图，提供 Agent 诊断工具与带确认闸门的进程操作。仅支持 Windows。"
+  },
+  "added": "2026-12-13"
+}
