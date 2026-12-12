@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "philmingdao/dsh-silk-scroll",
+  "name": "dsh-silk-scroll",
+  "repository": "https://github.com/philmingdao/dsh-silk-scroll",
+  "category": "ui",
+  "description": {
+    "en": "Damped follow for streaming replies: new tokens ease into view instead of snapping to the bottom. Scrolling up, wheeling, or pressing the pointer hands control back to the native scrollport immediately, and the plugin falls back to native behavior under prefers-reduced-motion. Client-only, with no network requests or telemetry.",
+    "zh": "流式回复的平滑跟随：新内容带阻尼滑入视野底部，而不是每帧硬贴。上滚、滚动滚轮或按下指针即立刻把控制权交还原生滚动区域；系统启用「减少动态效果」时完全走原生行为。纯客户端插件，无网络请求、无遥测。"
+  },
+  "added": "2026-12-13"
+}
