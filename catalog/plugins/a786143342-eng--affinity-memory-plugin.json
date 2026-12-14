@@ -1,0 +1,12 @@
+{
+    "id":  "a786143342-eng/affinity-memory-plugin",
+    "name":  "affinity-memory-plugin",
+    "repository":  "https://github.com/a786143342-eng/affinity-memory-plugin",
+    "description":  {
+                        "en":  "Affinity-driven memory layer for DeepSeek Harness: stores discrete affinity events with saturation, decay and top-k recall, and adds a settings panel for person cards, cognition and memories.",
+                        "zh":  "面向 DeepSeek Harness 的好感度记忆层：把互动存成离散好感事件，带饱和、衰减与 top-k 回忆，并提供人物卡、认知与记忆库的设置面板。"
+                    },
+    "added":  "2026-12-14",
+    "category":  "memory",
+    "$schema":  "../schema/plugin.schema.json"
+}
