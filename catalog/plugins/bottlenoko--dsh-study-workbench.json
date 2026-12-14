@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "BottleNoko/dsh-study-workbench",
+  "name": "dsh-study-workbench",
+  "repository": "https://github.com/BottleNoko/dsh-study-workbench",
+  "category": "tools",
+  "description": {
+    "en": "Local-first personal learning workbench for DeepSeek Harness with syllabus-aware interactive micro-courses, SM-2/FSRS flashcards, mistake tracking, mock exams with A4 printable papers, offline OCR knowledge base, and local SVG analytics.",
+    "zh": "求索 · DSH Study：本地优先、零外部依赖的通用自主学习工作台，提供考纲分级微课精讲、SM-2/FSRS 原子卡片复习、错题本、整套真题模拟实考与 A4 试卷打印、拍照 OCR 本地知识库及 SVG 复盘大屏。"
+  },
+  "added": "2026-12-14"
+}
