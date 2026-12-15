@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "JasperPengC/dsh-mcp-skills-board",
+  "name": "dsh-mcp-skills-board",
+  "repository": "https://github.com/JasperPengC/dsh-mcp-skills-board",
+  "category": "ui",
+  "description": {
+    "en": "Adds a sidebar panel and a plugin-page section for managing MCP servers and skills, with status lights, per-row enable switches, four-state skill switches, skill create/edit, MCP import and export, and an add-server form that can be filled from JSON.",
+    "zh": "在侧栏面板和插件页里管理 MCP 服务器与技能：状态灯、逐行启停开关、技能四态切换与新建编辑、MCP 配置导入导出，以及可直接粘贴 JSON 的添加服务器表单。"
+  },
+  "added": "2026-10-23"
+}
