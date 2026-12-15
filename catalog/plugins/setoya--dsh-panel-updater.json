@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "setoya/dsh-panel-updater",
+  "name": "dsh-panel-updater",
+  "repository": "https://github.com/setoya/dsh-panel-updater",
+  "category": "tools",
+  "description": {
+    "en": "Sidebar updater for DeepSeek Harness plugins: checks installed plugins and plugin sources, installs newer versions in the background, reports dependency and extension problems with one-click repairs, tracks GitHub releases for local installs, upgrades npm alias installs, and exports the setup as a sync code.",
+    "zh": "DSH 插件侧栏更新器：检查已安装插件与插件源并后台更新，报告依赖与扩展问题并可一键修复，本地安装可追踪 GitHub Release，npm 别名安装也能升级，还能用同步码导出整套配置。"
+  },
+  "added": "2026-12-15"
+}
