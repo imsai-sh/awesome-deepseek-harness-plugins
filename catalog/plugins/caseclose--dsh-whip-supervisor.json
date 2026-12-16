@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "caseclose/dsh-whip-supervisor",
+  "name": "dsh-whip-supervisor",
+  "repository": "https://github.com/caseclose/dsh-whip-supervisor",
+  "category": "model",
+  "description": {
+    "en": "Host-only plugin that calls a separate supervisor model to inject a one-line Chinese notice via agent.steer() when the main model only thinks and calls tools without writing visible text.",
+    "zh": "Host-only 插件：当主模型连续只思考、调工具却无用户可见文字时，调用独立监督模型通过 agent.steer() 注入一句中文 notice 催促其开口汇报，支持步级与收尾双触发及静态回退。"
+  },
+  "added": "2026-12-16"
+}
