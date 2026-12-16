@@ -5,8 +5,8 @@
   "repository": "https://github.com/exoticknight/dsh-system1",
   "category": "tools",
   "description": {
-    "en": "Connect multiple decision providers and models through one interface: Jev via TypeSafe, Clef via Cloudflare, Drex via Nace, Decider via meraGPT, self-hosted Laya, and compatible custom providers. Agents and plugins can classify content, filter candidates, score against criteria, or locate objects in images, then use structured results in their workflows.",
-    "zh": "用同一接口接入多种决策提供商与模型：在线可选 TypeSafe 提供的 Jev、Cloudflare 提供的 Clef、Nace 提供的 Drex、meraGPT 提供的 Decider 1；本地可连接 Laya，也支持兼容的自定义 provider。Agent 和插件可用它进行内容分类、候选筛选、按标准评分或图片定位，再用结构化结果继续自己的流程。"
+    "en": "Structured decisions and evidence location for DeepSeek Harness agents and plugins. Classify, filter, or score with providers including Decider via meraGPT; optionally highlight matching text or locate objects in an image.",
+    "zh": "为 DeepSeek Harness 的 Agent 和插件提供结构化判断与证据定位。可通过包括 meraGPT 的 Decider 在内的提供方进行分类、筛选或评分，也可按需高亮匹配文字或定位图片中的物体。"
   },
   "added": "2026-10-15"
 }
