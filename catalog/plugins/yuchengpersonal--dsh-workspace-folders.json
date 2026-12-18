@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yuchengpersonal/dsh-workspace-folders",
+  "name": "dsh-workspace-folders",
+  "repository": "https://github.com/yuchengpersonal/dsh-workspace-folders",
+  "category": "tools",
+  "description": {
+    "en": "Attach multiple folders to one DeepSeek Harness workspace through a Codex-style folder editor, with a primary folder for new blank sessions, batch-added folders, and workspace-scoped sandbox access.",
+    "zh": "通过 Codex 式文件夹编辑器为一个 DeepSeek Harness 工作区附加多个文件夹，支持主文件夹、批量添加与工作区级沙箱访问。"
+  },
+  "added": "2026-12-18"
+}
