@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "HPchick/dsh-dedicated-autocompressor",
+  "name": "dsh-dedicated-autocompressor",
+  "repository": "https://github.com/HPchick/dsh-dedicated-autocompressor",
+  "category": "session",
+  "description": {
+    "en": "Automatically compacts long DSH conversations at a configurable token threshold. Users can choose the summarization model, edit summaries in the conversation and recall the original messages for one request. Counts tokens offline for DeepSeek Flash and V4 Pro.",
+    "zh": "在会话达到设定的 token 阈值时自动压缩上下文。可选择摘要模型，在对话中编辑摘要，或仅在下一次请求中临时召回原文。支持 DeepSeek Flash 和 V4 Pro 离线分词计数。"
+  },
+  "added": "2026-12-18"
+}
