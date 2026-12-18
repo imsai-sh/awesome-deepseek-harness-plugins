@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "PerryLink/dsh-audit-log",
+  "name": "dsh-audit-log",
+  "repository": "https://github.com/PerryLink/dsh-audit-log",
+  "category": "tools",
+  "description": {
+    "en": "Local hash-chained audit log for DeepSeek Harness: tamper-evident append, verify, tail, retention, CUA operation/approval evidence, and SIEM-friendly JSONL/JSON export.",
+    "zh": "本地哈希链审计日志：防篡改追加、校验、尾部查看、保留策略，支持 CUA 操作/审批证据与 SIEM 友好导出。"
+  },
+  "added": "2026-12-18"
+}
