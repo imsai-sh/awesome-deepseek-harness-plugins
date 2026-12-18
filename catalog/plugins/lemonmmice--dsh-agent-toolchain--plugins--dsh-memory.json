@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lemonmmice/dsh-agent-toolchain/plugins/dsh-memory",
+  "name": "dsh-memory",
+  "repository": "https://github.com/lemonmmice/dsh-agent-toolchain",
+  "category": "memory",
+  "description": {
+    "en": "Save verified fixes with evidence and reusable lessons in SQLite, then search them across DSH sessions by project or keyword. Remote embeddings are optional. Windows x64 with Node.js 24.",
+    "zh": "把已验证的修复和证据与可复用的排障经验分开存入 SQLite，在新会话中按项目或关键词检索。可选远程向量检索，适用于 Windows x64 和 Node.js 24。"
+  },
+  "added": "2026-12-17"
+}
