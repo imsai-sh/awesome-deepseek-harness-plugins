@@ -5,8 +5,8 @@
   "repository": "https://github.com/exoticknight/dsh-system1",
   "category": "tools",
   "description": {
-    "en": "A typed System One decision service and agent tool for yes/no checks, classification, and scoring in DeepSeek Harness.",
-    "zh": "面向 DeepSeek Harness 的类型安全 System One 判断服务与 Agent 工具，支持是非判断、分类和评分。"
+    "en": "Structured decisions and evidence location for DeepSeek Harness agents and plugins. Classify, filter, or score with providers including Decider via meraGPT; optionally highlight matching text or locate objects in an image.",
+    "zh": "为 DeepSeek Harness 的 Agent 和插件提供结构化判断与证据定位。可通过包括 meraGPT 的 Decider 在内的提供方进行分类、筛选或评分，也可按需高亮匹配文字或定位图片中的物体。"
   },
   "added": "2026-10-15"
 }
