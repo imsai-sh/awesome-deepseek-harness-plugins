@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "moonmoonCL/dsh-composer-weather",
+  "name": "dsh-composer-weather",
+  "repository": "https://github.com/moonmoonCL/dsh-composer-weather",
+  "category": "ui",
+  "description": {
+    "en": "Restrained ambient weather above the DeepSeek Harness composer: fine snow by default or fine rain, drawn only in a local band about 160px above the input and following the host light/dark theme. It does not read drafts, react to sends, capture input, make sound or use the network, or change the host theme or layout.",
+    "zh": "在 DeepSeek Harness 输入框上方约 160px 的局部区域显示克制的细雪（默认）或细雨，跟随宿主深浅主题；不读取草稿、不响应发送、不接管输入，没有声音或网络请求，也不改宿主主题或布局。"
+  },
+  "added": "2026-12-18"
+}
