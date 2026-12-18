@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "corkiauto-corp/vexrim-connect",
+  "name": "vexrim-connect",
+  "repository": "https://github.com/corkiauto-corp/vexrim-connect",
+  "category": "tools",
+  "description": {
+    "en": "DSH enterprise account connector: company login, subscription skills, dynamically discovered model pools, and a read-only ASIN check tool.",
+    "zh": "DSH 企业账号连接器：公司账号登录、订阅技能下发、动态模型池发现与只读 ASIN 检查工具。"
+  },
+  "added": "2026-12-18"
+}
