@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "beacon-ai-labs/dsh-explore",
+  "name": "DSH Explore",
+  "repository": "https://github.com/beacon-ai-labs/dsh-explore",
+  "category": "tools",
+  "description": {
+    "en": "Search for interactive projects in chat and try them in the Harness side panel. Supported projects can be used to draft editable prompts with creator attribution and a link to the original.",
+    "zh": "在对话中搜索小游戏、3D 场景和交互图表，在侧栏直接体验。支持「制作同款」的作品可以生成带原作者署名和原作链接的提示词草稿。"
+  },
+  "added": "2026-12-16"
+}
