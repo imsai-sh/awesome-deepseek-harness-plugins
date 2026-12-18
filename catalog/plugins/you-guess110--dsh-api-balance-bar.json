@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "You-guess110/dsh-api-balance-bar",
+  "name": "dsh-api-balance-bar",
+  "repository": "https://github.com/You-guess110/dsh-api-balance-bar",
+  "category": "ui",
+  "description": {
+    "en": "Developed by 蓝色大肥鱼 for the author's personal use. Unofficial DSH plugin: shows official DeepSeek API-key balances (total, granted, topped-up; CNY and USD separately) in a bottom bar. Supports automatic refresh after model requests, manual refresh, a fresh-check on focus, and an optional session-completion chime under Settings → General → Notifications. Clicking the bar opens dsh-context's Context Insights page when available, with a dialog containing its address when missing.",
+    "zh": "由蓝色大肥鱼开发，供作者个人使用。非官方 DSH 插件：在底部余额栏显示 DeepSeek 官方 API Key 的余额（总额、赠送、充值；CNY 与 USD 分开显示），支持请求结束后自动刷新、手动刷新和窗口聚焦时检查。点击余额栏可进入已安装的 dsh-context「上下文洞察」页面，并可返回会话；未安装时会弹窗给出插件地址。提供可在「设置 → 通用设置 → 通知」开关的会话完成三音上行提示音。"
+  },
+  "added": "2026-12-18"
+}
