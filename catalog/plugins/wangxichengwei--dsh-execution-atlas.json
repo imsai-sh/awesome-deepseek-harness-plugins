@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wangxichengwei/dsh-execution-atlas",
+  "name": "dsh-execution-atlas",
+  "repository": "https://github.com/wangxichengwei/dsh-execution-atlas",
+  "category": "ui",
+  "description": {
+    "en": "Adds a read-only Task flow tab to the DSH right sidebar for the current session. When a plan exists it shows progress, estimated and actual durations, and key steps with subtask drill-down; single text replies collapse to one summary. Advanced analysis provides search, failure filters, file differences, replay and locating records back in the conversation. Data comes only from the session's executionGraphAtlas projection; session records are not modified and tools are not re-run.",
+    "zh": "在当前 DSH 会话的右侧栏加入只读「任务流程」页签。有计划时显示进度、预计与实际用时、关键步骤及子任务下钻，单次纯文字回复折叠为一条摘要；高级分析提供搜索、失败筛选、文件差异、历史回放和记录定位。数据仅来自会话已有的 executionGraphAtlas 投影，不修改会话记录，也不重新执行工具。"
+  },
+  "added": "2026-12-19"
+}
