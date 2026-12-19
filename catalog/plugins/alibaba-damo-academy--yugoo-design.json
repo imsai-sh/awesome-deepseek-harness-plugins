@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "alibaba-damo-academy/yugoo-design/packages/dsh",
+  "name": "Yugoo Design",
+  "repository": "https://github.com/alibaba-damo-academy/yugoo-design",
+  "category": "tools",
+  "description": {
+    "en": "Yugoo Design plugin for DeepSeek Harness: an editable design panel beside the conversation that turns a rough idea into functions, flows, rules, data, permissions and pages, with a Web App Kit, structured knowledge and local version history.",
+    "zh": "面向 DeepSeek Harness 的语构设计系统插件：在对话旁提供可编辑的设计面板，把模糊想法逐步推进为功能、流程、规则、数据、权限与页面方案，并支持 Web App Kit、结构化知识与本地版本历史。"
+  },
+  "added": "2026-12-03"
+}
