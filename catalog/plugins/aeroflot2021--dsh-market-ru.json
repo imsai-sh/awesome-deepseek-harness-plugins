@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Aeroflot2021/dsh-market-ru",
+  "name": "dsh-market-ru",
+  "repository": "https://github.com/Aeroflot2021/dsh-market-ru",
+  "category": "ui",
+  "description": {
+    "en": "Russian localization for the DSH Plugin Market: plugin descriptions and category labels are rendered from a bundled 15,400-entry offline dictionary, with an online fallback for cards it does not contain. The market package is not modified and the market's own interface strings are not translated.",
+    "zh": "为 DSH 插件市场提供俄语本地化：插件描述与分类名称取自内置的 15,400 条离线词典，词典中缺失的卡片回退到在线翻译。不修改市场包本体，也不翻译市场自身的界面文字。"
+  },
+  "added": "2026-12-11"
+}
