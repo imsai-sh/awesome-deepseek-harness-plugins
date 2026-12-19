@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "gifts1912/wechat-markdown-article-format-welayout/packages/harness",
+  "name": "dsh-wechat-markdown-article-format-welayout",
+  "repository": "https://github.com/gifts1912/wechat-markdown-article-format-welayout",
+  "category": "tools",
+  "description": {
+    "en": "WeChat article formatter for Word and Markdown: converts .docx or Markdown drafts to WeChat Official Account HTML with inline styles, highlighted code, lists and tables, turns footnotes and outside links into reference notes, lists images to upload, and previews in the sidebar with one-click copy. Closed source; 5 free articles, then a paid license.",
+    "zh": "公众号排版与Markdown转公众号：把 Word（docx）或 Markdown 稿排成微信公众号格式（样式内联、代码高亮、列表和表格），脚注和外链转文末参考链接，列出要上传的图片，右侧栏预览后一键复制；在本机处理。闭源，免费排 5 篇，之后付费。"
+  },
+  "added": "2026-12-19"
+}
