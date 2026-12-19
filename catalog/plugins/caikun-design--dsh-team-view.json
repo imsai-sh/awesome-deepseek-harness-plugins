@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "caikun-design/dsh-team-view",
+  "name": "dsh-team-view",
+  "repository": "https://github.com/caikun-design/dsh-team-view",
+  "category": "ui",
+  "description": {
+    "en": "Draws agent team collaboration as a mind map from the root session to subagents and their shared tasks, marking task dependencies, claimable tasks, idle owners, and overlapping write scopes. Each task node shows a whale animated by task state; member details show the model in use and allow changing the model for that member.",
+    "zh": "把智能体团队协作画成导图：从根会话到子智能体及其负责的共享任务，标出任务依赖、可认领状态、负责人未运行和写入范围重叠。任务节点上的鲸鱼随任务状态变化；成员详情显示所用模型，并可更改该成员使用的模型。"
+  },
+  "added": "2026-12-16"
+}
