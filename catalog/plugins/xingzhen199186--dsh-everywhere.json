@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xingzhen199186/dsh-everywhere",
+  "name": "dsh-everywhere",
+  "repository": "https://github.com/xingzhen199186/dsh-everywhere",
+  "category": "tools",
+  "description": {
+    "en": "Use the DSH running on your computer from your phone or another computer. After a QR-code pairing, the phone page can read sessions, send messages, answer approvals, upload files and view images, with read-aloud and voice input. Several connection routes coexist and you pick one: same-Wi-Fi LAN, Tailscale, Cloudflare tunnels (temporary or fixed), a self-hosted relay and a multi-user relay. Writing files, running commands and managing folders are off by default and must be enabled one by one; delete and move require a confirm from the model. Also includes a remote window for another computer's interface, A/B collaboration, and a soul-transfer feature that packs a DSH setup and moves it to another machine. Chinese and English are both complete across the phone page, the Android app and the desktop settings page.",
+    "zh": "在手机上（或另一台电脑上）使用这台电脑上的 DSH。扫码配对后，手机页可以看会话、发消息、审批、上传文件、看图，也能语音朗读与语音输入。连接方式有几条路并存、按场景自选：同一 Wi-Fi 的内网直连、Tailscale、Cloudflare 隧道（临时或固定）、自建中继与多用户中继。文件写入、命令执行、目录管理默认关闭，需逐项打开；删除与移动要求模型带 confirm。还带远程窗口（看另一台电脑的界面）、A/B 端协作，以及把一台电脑的 DSH 整体搬到另一台的「移魂」。手机页、Android App 与桌面设置页三端中英双语完整。"
+  },
+  "added": "2026-12-05"
+}
