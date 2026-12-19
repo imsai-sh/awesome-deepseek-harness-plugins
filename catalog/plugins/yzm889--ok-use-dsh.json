@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Yzm889/ok-use-dsh",
+  "name": "ok-use-dsh",
+  "repository": "https://github.com/Yzm889/ok-use-dsh",
+  "category": "tools",
+  "description": {
+    "en": "DSH MCP adapter that registers a separately installed ok-use executable as a stdio server for desktop screenshots, mouse and keyboard input, window inspection, and command tools.",
+    "zh": "DSH MCP 适配插件，将另行安装的 ok-use 可执行文件注册为 stdio 服务器，提供桌面截图、鼠标与键盘输入、窗口检查和命令工具。"
+  },
+  "added": "2026-12-20"
+}
