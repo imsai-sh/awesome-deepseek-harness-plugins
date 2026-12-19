@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "SimpleAI2026/SimpleDSHPlugins/MyCreatorPlugin",
+  "name": "MyCreatorPlugin",
+  "repository": "https://github.com/SimpleAI2026/SimpleDSHPlugins",
+  "category": "tools",
+  "description": {
+    "en": "Creator workbench that replaces the chat area with image, video, inspiration, game, and novel modes, with configurable provider channels and built-in prompt libraries.",
+    "zh": "创作工作台，用图片、视频、灵感、游戏和小说五种模式替代聊天主区，可配置服务商渠道，内置 Prompt 案例库。"
+  },
+  "added": "2026-12-15"
+}
