@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wwweeerrr123/scidata-pipeline/dsh-plugin",
+  "name": "dsh-scidata-plugin",
+  "repository": "https://github.com/wwweeerrr123/scidata-pipeline",
+  "category": "tools",
+  "description": {
+    "en": "Registers three DSH tools that run the SciData-Pipeline Python CLI on simulation and experiment logs: scidata_demo runs the built-in 30-row demo, scidata_run cleans a YAML-configured dataset and writes a metrics summary (optional chunksize and outlier-method overrides go through a temporary config), and scidata_validate checks the config before a run. Each tool spawns Python without a shell, keeps workdir and config paths inside a configured project root, forwards tool cancellation, applies a per-call timeout, and returns the exit code, the parsed summary JSON and the artifact paths.",
+    "zh": "把 SciData-Pipeline 的 Python CLI 注册成三个 DSH 工具：scidata_demo 跑内置的 30 行演示，scidata_run 按 YAML 配置清洗数据并写出指标汇总（分块大小与异常值方法可用临时配置覆盖），scidata_validate 在运行前校验配置。工具以子进程调用 Python，不走 shell，工作目录与配置路径限制在配置的项目根目录内，支持取消与单次超时，返回退出码、解析后的 summary JSON 与产物路径。"
+  },
+  "added": "2026-12-19"
+}
