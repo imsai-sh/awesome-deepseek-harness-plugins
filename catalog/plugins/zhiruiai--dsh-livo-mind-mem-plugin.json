@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zhiruiai/dsh-livo-mind-mem-plugin",
+  "name": "dsh-mind-mem-plugin",
+  "repository": "https://github.com/zhiruiai/dsh-livo-mind-mem-plugin",
+  "category": "memory",
+  "description": {
+    "en": "Stores facts and preferences in local SQLite and retrieves the original Chinese or English statements across DeepSeek Harness sessions.",
+    "zh": "在本地 SQLite 保存事实和偏好，跨 DeepSeek Harness 会话找回对应的中文或英文原话。"
+  },
+  "added": "2026-12-09"
+}
