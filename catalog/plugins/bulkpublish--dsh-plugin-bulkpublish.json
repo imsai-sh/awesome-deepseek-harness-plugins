@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "bulkpublish/dsh-plugin-bulkpublish",
+  "name": "dsh-plugin-bulkpublish",
+  "repository": "https://github.com/bulkpublish/dsh-plugin-bulkpublish",
+  "category": "tools",
+  "description": {
+    "en": "Connects the BulkPublish hosted MCP server to DeepSeek Harness through dsh-mcp-client over streamable HTTP, authenticated with a BulkPublish API key read from the environment. Registers 32 tools for drafting, scheduling, publishing and analysing social media posts across 15 platforms, plus media uploads and inbox conversations. Requires a BulkPublish account.",
+    "zh": "通过 dsh-mcp-client 以 streamable HTTP 方式将 BulkPublish 托管 MCP 服务器接入 DeepSeek Harness，使用从环境变量读取的 BulkPublish API 密钥进行认证。注册 32 个工具，用于在 15 个平台上起草、排期、发布和分析社交媒体帖子，并支持媒体上传与收件箱会话。需要 BulkPublish 账号。"
+  },
+  "added": "2026-12-12"
+}
