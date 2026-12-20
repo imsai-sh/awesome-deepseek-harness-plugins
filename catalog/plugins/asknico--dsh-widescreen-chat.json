@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "asknico/dsh-widescreen-chat",
+  "name": "dsh-widescreen-chat",
+  "repository": "https://github.com/asknico/dsh-widescreen-chat",
+  "category": "ui",
+  "description": {
+    "en": "Removes the 920px content-width cap in DeepSeek Harness conversations so the transcript, composer, and dock cards fill the full column. Disable the plugin to restore the official layout.",
+    "zh": "移除 DeepSeek Harness 对话页的 920px 内容宽度上限，让正文、输入框和停靠卡片铺满整列。关闭插件即可恢复官方布局。"
+  },
+  "added": "2026-12-20"
+}
