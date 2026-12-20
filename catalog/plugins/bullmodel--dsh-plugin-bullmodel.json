@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "BullModel/dsh-plugin-bullmodel",
+  "name": "dsh-bullmodel",
+  "repository": "https://github.com/BullModel/dsh-plugin-bullmodel",
+  "category": "model",
+  "description": {
+    "en": "BullModel multi-model provider and live token pricing tools for DeepSeek Harness: configures the `bullmodel` OpenAI-compatible provider in `llm-pi-ai` (`https://api.bullmodel.com/v1`, `BULLMODEL_API_KEY`) for DeepSeek, GPT, Claude and Gemini models, and exposes three read-only zero-key tools (`bullmodel_models`, `bullmodel_budget`, `bullmodel_setup`) with offline snapshot fallback. MIT licensed.",
+    "zh": "DeepSeek Harness 的 BullModel 多模型提供商与实时比价插件：通过 `cordis.patch.yml` 在 `llm-pi-ai` 中注入兼容 DeepSeek、GPT、Claude 与 Gemini 的 `bullmodel` 渠道（`https://api.bullmodel.com/v1`，使用环境变量 `BULLMODEL_API_KEY`），并提供三个无需 Key 即可运行的只读工具（`bullmodel_models`、`bullmodel_budget`、`bullmodel_setup`，支持离线快照回退）。MIT 开源。"
+  },
+  "added": "2026-12-20"
+}
