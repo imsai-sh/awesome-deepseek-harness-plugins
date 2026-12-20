@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ershisiqiaomingyue/dsh-running-status",
+  "name": "dsh-running-status",
+  "repository": "https://github.com/ershisiqiaomingyue/dsh-running-status",
+  "category": "ui",
+  "description": {
+    "en": "Moves the running status into a fixed slot above the composer in DeepSeek Harness, with a dot-ring icon and theme-aware styling.",
+    "zh": "将 DeepSeek Harness 的运行状态固定在输入框上方，配有圆点环形图标并跟随主题明暗。"
+  },
+  "added": "2026-12-20"
+}
