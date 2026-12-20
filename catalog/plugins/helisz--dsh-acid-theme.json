@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "helisz/dsh-acid-theme",
+  "name": "dsh-acid-theme",
+  "repository": "https://github.com/helisz/dsh-acid-theme",
+  "category": "theme",
+  "description": {
+    "en": "Acid-green industrial dark theme for the DeepSeek Harness Web UI, with custom top and bottom bars, a sidebar banner, Pixelarticons, and a model-provider column.",
+    "zh": "为 DeepSeek Harness Web UI 提供酸性绿工业暗色主题，包含自定义顶栏与底栏、侧栏横幅、Pixelarticons 图标与模型提供方列。"
+  },
+  "added": "2026-12-20"
+}
