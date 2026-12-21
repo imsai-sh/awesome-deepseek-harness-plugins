@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yes-this-app/dsh-plugin-tongkuan",
+  "name": "dsh-plugin-tongkuan",
+  "repository": "https://github.com/yes-this-app/dsh-plugin-tongkuan",
+  "category": "tools",
+  "description": {
+    "en": "YesThis searches creative examples, AI tools and agent skills by task in English or Chinese. It turns a chosen reference and a new subject into a project brief with source links.",
+    "zh": "同款 YesThis 在 DSH 中按任务查找创作案例、AI 工具和技能，支持中英文。选定参考作品并输入新主题后，可生成附有来源链接的制作说明。"
+  },
+  "added": "2026-12-21"
+}
