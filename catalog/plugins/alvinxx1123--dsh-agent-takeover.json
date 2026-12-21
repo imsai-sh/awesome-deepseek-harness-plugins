@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "alvinxx1123/dsh-agent-takeover",
+  "name": "dsh-agent-takeover",
+  "repository": "https://github.com/alvinxx1123/dsh-agent-takeover",
+  "category": "session",
+  "description": {
+    "en": "Local-first cross-agent session handoff sidebar for DeepSeek Harness: discovers Codex, Claude Code, Gemini CLI, and Antigravity sessions, compresses them into source-linked handoff capsules with preview and redaction, and launches DSH sessions.",
+    "zh": "DeepSeek Harness 本地跨端会话接力侧边栏插件：自动发现本机 Codex、Claude Code、Gemini CLI 与 Antigravity 会话，压缩为可回查原文、带隐私脱敏的交接胶囊，预览确认后一键拉起 DSH 会话继续执行。"
+  },
+  "added": "2026-12-21"
+}
