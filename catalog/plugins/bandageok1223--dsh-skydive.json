@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "bandageok1223/dsh-skydive",
+  "name": "dsh-skydive",
+  "repository": "https://github.com/bandageok1223/dsh-skydive",
+  "category": "voice",
+  "description": {
+    "en": "Open-source Windows/macOS desktop voice and Computer Use companion for DeepSeek Harness. A floating glass input bar switches between continuous local voice and typing; holding Alt captures a screen circle as an attachment. The bundle adds native window and owned-popup discovery, optional local RapidOCR text grounding, cautious control memory, adaptive content-change pacing, and bounded Computer Use tools. Repository install: the monorepo bundle under packages/bundle declares dsh.bundle and ships typecheck/build/tests plus a GitHub Release tarball; no npm package is published yet.",
+    "zh": "开源的 Windows/macOS 桌面语音与 Computer Use 搭档。悬浮玻璃输入栏可切换连续本地语音与文字输入，按住 Alt 圈选屏幕并把截图附给下一条指令。插件提供原生窗口及 owned popup 枚举、可选本地 RapidOCR 文字定位、谨慎的控件记忆、根据内容变化与稳定性判断的自适应执行节奏，以及有边界的 Computer Use 工具。当前为仓库/GitHub Release 安装：packages/bundle 下的单体包声明了 dsh.bundle，并提供类型检查、构建、测试和预构建 tarball；尚未发布 npm 包。"
+  },
+  "added": "2026-12-21"
+}
