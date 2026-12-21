@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "followbin/dsh-selection",
+  "name": "dsh-selection",
+  "repository": "https://github.com/followbin/dsh-selection",
+  "category": "tools",
+  "description": {
+    "en": "Select text or capture a region of the screen in any app and process it with DSH models: built-in translate, summarize, explain, extract text and Ask, plus custom instructions as one-click selection skills and screenshot actions; captures can be annotated, pinned and saved. macOS 14+ and Windows 10/11.",
+    "zh": "在任意应用里划词或框选屏幕，用 DSH 的模型处理：内置翻译、总结、解释、提取文字和 Ask，也支持自定义指令——划词技能与截图功能可各自新建并一键触发；截图可标注、贴图、保存。支持 macOS 14+ 与 Windows 10/11。"
+  },
+  "added": "2026-12-21"
+}
