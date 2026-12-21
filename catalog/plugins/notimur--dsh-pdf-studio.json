@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "NoTimur/dsh-pdf-studio",
+  "name": "dsh-pdf-studio",
+  "repository": "https://github.com/NoTimur/dsh-pdf-studio",
+  "category": "tools",
+  "description": {
+    "en": "Local-first PDF editor for DeepSeek Harness with a full-page workspace that can also open beside a chat. Replace existing page text with a background-matched overlay, annotate, sign, organize pages, merge documents, and export through five pdf_studio_* agent tools. MIT licensed; English, Russian, and Simplified Chinese UI.",
+    "zh": "本地优先的 PDF 编辑器，为 DeepSeek Harness 提供完整工作区，也可在聊天旁打开。可通过带背景匹配的覆盖层替换现有页面文字，使用五个 pdf_studio_* 代理工具进行标注、签名、页面整理、合并与导出。MIT 许可，界面提供英语、俄语和简体中文。"
+  },
+  "added": "2026-12-20"
+}
