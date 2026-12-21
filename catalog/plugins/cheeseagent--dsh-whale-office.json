@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "CheeseAgent/dsh-whale-office",
+  "name": "dsh-whale-office",
+  "repository": "https://github.com/CheeseAgent/dsh-whale-office",
+  "category": "ui",
+  "description": {
+    "en": "A borderless, desktop-level pixel-art whale office pet for DeepSeek Harness on Windows: six workstations show live session states (running, waiting for approval, or finished-unread), with sub-agent whales, per-session hashed hats, idle animations and a sliding glass door.",
+    "zh": "一个运行在 Windows 上的 DeepSeek Harness 无边框桌面像素鲸鱼办公室桌宠：六个工位实时显示会话状态（运行中、等待审批或完工待看），带子代理小鲸鱼、按会话分配的帽子、休闲动作和滑动玻璃门。"
+  },
+  "added": "2026-12-21"
+}
