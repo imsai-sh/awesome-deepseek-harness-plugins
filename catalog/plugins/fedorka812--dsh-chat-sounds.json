@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "fedorka812/dsh-chat-sounds",
+  "name": "dsh-chat-sounds",
+  "repository": "https://github.com/fedorka812/dsh-chat-sounds",
+  "category": "notify",
+  "description": {
+    "en": "Synthesized chimes for chat attention (pending question or approval), task completion, errors, chat start and turn stop, with sidebar row markers, a collapsed-sidebar status lamp and per-event sound settings (volume, timbre, mute).",
+    "zh": "为 DSH 聊天提供合成提示音（需要你回复或审批、任务完成、出错、开始工作、停止），并在侧边栏显示状态标记，折叠侧栏时在按钮上显示状态灯；支持按事件设置音量、音色与静音。"
+  },
+  "added": "2026-12-21"
+}
