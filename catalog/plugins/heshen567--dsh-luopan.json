@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "heshen567/dsh-luopan",
+  "name": "dsh-luopan",
+  "repository": "https://github.com/heshen567/dsh-luopan",
+  "category": "ui",
+  "description": {
+    "en": "A tiered in-app guide for DeepSeek Harness with beginner, intermediate, and advanced routes, presented one card at a time.",
+    "zh": "DSH 分层导航插件：新人、入门、资深三条路线，一步一张卡。"
+  },
+  "added": "2026-12-22"
+}
