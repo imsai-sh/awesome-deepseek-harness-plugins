@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ADgirmy/dsh-chatlike",
+  "name": "dsh-chatlike",
+  "repository": "https://github.com/ADgirmy/dsh-chatlike",
+  "category": "session",
+  "description": {
+    "en": "DeepSeek Chat-like conversation experience: edit, regenerate, switch, hide, or delete prompt/reply versions within the same session, with a version tree and image sharing.",
+    "zh": "DeepSeek Chat 风格的对话体验：同一会话内编辑、重新生成、切换、隐藏或删除提问/回答版本，支持版本树与图片分享。"
+  },
+  "added": "2026-12-22"
+}
