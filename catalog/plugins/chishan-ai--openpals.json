@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "chishan-ai/openpals",
+  "name": "openpals",
+  "repository": "https://github.com/chishan-ai/openpals",
+  "category": "workflow",
+  "description": {
+    "en": "Local-first, end-to-end encrypted multiplayer multi-agent collaboration rooms for DeepSeek Harness with shared channels, CAS task board, isolated per-task Git worktrees, and machine-owner tool approvals.",
+    "zh": "面向 DeepSeek Harness 的本地优先、端到端加密多人多 Agent 协作房间，提供共享频道、CAS 任务板、任务级 Git Worktree 隔离与本机主权工具审批。"
+  },
+  "added": "2026-12-11"
+}
