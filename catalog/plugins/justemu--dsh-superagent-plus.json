@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "justemu/dsh-superagent-plus",
+  "name": "dsh-superagent-plus",
+  "repository": "https://github.com/justemu/dsh-superagent-plus",
+  "category": "workflow",
+  "description": {
+    "en": "Proactive coding agent for one GitHub repository as a DeepSeek Harness bundle: listens to GitHub issues, pull requests, comments and CI, with optional Feishu and DingTalk sources, gates each request through an allow-list policy, runs it in an isolated session and worktree, opens a pull request, and replies only when a person must act. Runs natively on Windows and POSIX.",
+    "zh": "把一个 GitHub 仓库交给 DeepSeek Harness 的主动式编码智能体：监听 issue、PR、评论与 CI（可选飞书与钉钉来源），经白名单策略准入后为每个请求开独立会话与 worktree 干活、产出 PR，只在需要人行动时回复；支持 Windows 与 POSIX 原生运行。"
+  },
+  "added": "2026-12-14"
+}
