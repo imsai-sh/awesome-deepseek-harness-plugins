@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LISHUANGXI1412/dsh-toolgate",
+  "name": "@lishuangxi/dsh-toolgate",
+  "repository": "https://github.com/LISHUANGXI1412/dsh-toolgate",
+  "category": "tools",
+  "description": {
+    "en": "Per-session tool gate: choose from a composer dropdown which externally installed plugins' and MCP servers' tools are injected into the model context, and see the token cost of each choice. Built-in DSH tools are never hidden, the selection is applied by restricting the agent's tool scope, and a status tool reports visible/total counts per bundle.",
+    "zh": "按会话选择注入哪些外部插件与 MCP 服务的工具：输入框左侧下拉勾选来源，并显示每个选择占用的 token 成本。DSH 自带工具永不被隐藏，选择通过限制 agent 工具作用域生效，另有状态工具按来源汇报可见/总工具数。"
+  },
+  "added": "2026-12-16"
+}
