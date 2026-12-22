@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "koolara/dsh-theme-studio",
+  "name": "dsh-theme-studio",
+  "repository": "https://github.com/koolara/dsh-theme-studio",
+  "category": "theme",
+  "description": {
+    "en": "Adds a colour-theme dropdown to Settings → General with 17 palettes for DeepSeek Harness: Standard, Everforest, Gruvbox, and 14 themes adapted from Obsidian. The saved choice works in light, dark, and system modes.",
+    "zh": "在「设置 → 通用」中添加颜色主题下拉菜单，为 DeepSeek Harness 提供 17 套配色方案：Standard、Everforest、Gruvbox 以及 14 套改编自 Obsidian 的主题。所选主题会保存，并支持浅色、深色和跟随系统模式。"
+  },
+  "added": "2026-12-21"
+}
