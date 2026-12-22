@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LISHUANGXI1412/dsh-advisor-mode",
+  "name": "dsh-advisor-mode",
+  "repository": "https://github.com/LISHUANGXI1412/dsh-advisor-mode",
+  "category": "tools",
+  "description": {
+    "en": "An art-director model (MiniMax) reviews rendered frames, scores them, and returns paste-ready rewrites, while the working model keeps doing the edits. The advisor never edits files or runs commands: it judges the picture or returns one replacement block. Includes a per-project brief, an iteration ledger, a cost budget and a settings page with a connection test.",
+    "zh": "艺术指导模式：由 MiniMax 看渲染帧、打分并指出问题，返回可直接粘贴的改写块，主力模型继续干活。顾问不改文件也不执行命令：只评图或给出一个替换块。带项目 brief、迭代台账、成本预算和可测试连接的设置页。"
+  },
+  "added": "2026-12-14"
+}
