@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wangqiqi/code-sop-team-dsh",
+  "name": "code-sop-team-dsh",
+  "repository": "https://github.com/wangqiqi/code-sop-team-dsh",
+  "category": "workflow",
+  "description": {
+    "en": "A 13-role engineering SOP team: an orchestrator preset (delivery director) dispatches 12 member presets through named subagent tools with graded write permissions (7 readonly, 4 restricted-write, tech-spiker with web), and enforces four hard gates (plan approval, per-task verification, exit verification, patch-loop limit) through a zero-dependency Python CLI whose exit code is the only judge, with state at <project>/.dsh/sop/. Ships 9 user-invocable skills plus 12 member handbooks via a bundled SkillProvider; workflow semantics are grounded in the MAST failure taxonomy (arXiv:2503.13657) and spec-kit's clarify/analyze/converge gates. Installs from a git tag with no build step; verified on DSH 0.3.0-rc.4.",
+    "zh": "13 人工程 SOP 专家团：主理人 preset（交付总监）经 12 个命名派单工具调遣成员 preset（7 只读、4 受限写、调研员带 web），以零依赖 Python CLI 执行四道硬闸（规划批准、逐任务验收、出口验证、补丁循环限制），退出码是唯一判据，状态存于 <项目根>/.dsh/sop/。随包 9 个用户技能与 12 份成员手册（内置 SkillProvider 注册）；流程语义依据 MAST 失败分类（arXiv:2503.13657）与 spec-kit 的 clarify/analyze/converge 质量门设计。git tag 直装零构建，已在 DSH 0.3.0-rc.4 验证。"
+  },
+  "added": "2026-12-22"
+}
