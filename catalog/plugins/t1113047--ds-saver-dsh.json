@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "T1113047/ds-saver-dsh",
+  "name": "ds-saver-dsh",
+  "repository": "https://github.com/T1113047/ds-saver-dsh",
+  "category": "tools",
+  "description": {
+    "en": "DeepSeek Harness context cost console with automatic tool-result offload, local BM25 RAG, tree snapshots, a memory index and memory tree, handoff, and a token panel. It registers tree, rag, rag_index, misc, handoff, and ctx_console tools and exposes shared Host state through a Web panel and subagent invocation page.",
+    "zh": "DeepSeek Harness 的上下文成本控制台，提供自动工具结果保存、本地 BM25 RAG、目录树、记忆索引与记忆树、交接文档和词元面板；注册 tree、rag、rag_index、misc、handoff、ctx_console 工具，并通过 Web 面板和子 Agent 调用页共享 Host 状态。"
+  },
+  "added": "2026-12-18"
+}
