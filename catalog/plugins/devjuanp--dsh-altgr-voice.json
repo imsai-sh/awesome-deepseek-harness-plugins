@@ -1,0 +1,12 @@
+{
+    "$schema":  "../schema/plugin.schema.json",
+    "id":  "DevJuanP/dsh-altgr-voice",
+    "name":  "dsh-altgr-voice",
+    "repository":  "https://github.com/DevJuanP/dsh-altgr-voice",
+    "category":  "tools",
+    "description":  {
+                        "en":  "Hold AltGr in the DeepSeek Harness composer to dictate; releasing sends the recording to Groq Whisper and inserts the transcript into the draft.",
+                        "zh":  "在 DeepSeek Harness 输入框中按住 AltGr 说话，松开后通过 Groq Whisper 转写并插入草稿。"
+                    },
+    "added":  "2026-12-19"
+}
