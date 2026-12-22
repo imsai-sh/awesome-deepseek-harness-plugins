@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "SamuelChung2010/dsh-better-github",
+  "name": "dsh-better-github",
+  "repository": "https://github.com/SamuelChung2010/dsh-better-github",
+  "category": "tools",
+  "description": {
+    "en": "Import GitHub issues into editable DSH drafts, manage pull requests and inspect CI results using the local GitHub CLI.",
+    "zh": "复用本机 GitHub CLI，把 Issue 导入 DSH 会话草稿，管理 PR 并查看 CI 结果。"
+  },
+  "added": "2026-12-22"
+}
