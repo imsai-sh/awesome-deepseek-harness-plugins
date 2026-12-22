@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zmengle/dsh-plugin-alarm-clock",
+  "name": "dsh-plugin-alarm-clock",
+  "repository": "https://github.com/zmengle/dsh-plugin-alarm-clock",
+  "category": "ui",
+  "description": {
+    "en": "Sidebar alarm clock and countdown for DeepSeek Harness: multiple alarms with time zones and repeat rules, snooze and full-screen ringing, local audio sounds, countdown timer cards with early reminders, world clock, stopwatch, focus timer, white noise and five built-in wallpaper themes, plus seven alarm_clock_* model tools.",
+    "zh": "DeepSeek Harness 侧栏闹钟与倒计时：多个闹钟、跨时区与重复规则、贪睡与全屏响铃、本地音频铃声、带提前提醒的倒计时卡片、世界时钟、秒表、专注计时、白噪音和 5 套内置壁纸主题，并提供 7 个 alarm_clock_* 模型工具。"
+  },
+  "added": "2026-12-23"
+}
