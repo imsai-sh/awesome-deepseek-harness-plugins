@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LinXueyuanStdio/dsh-invest/apps/dsh-invest-workbench",
+  "name": "dsh-invest-workbench",
+  "repository": "https://github.com/LinXueyuanStdio/dsh-invest",
+  "category": "tools",
+  "description": {
+    "en": "A one-install DSH investment bundle: installs the invest core with charts, watchlist, portfolio and strategy execution, plus 72 component plugins including 60 market-data and execution providers.",
+    "zh": "一次装好的 DSH 投资组合包：装好带图表、自选、资产与策略执行的投资内核，并附带 72 个组件插件（含 60 个数据源与执行提供方）。"
+  },
+  "added": "2026-12-15"
+}
