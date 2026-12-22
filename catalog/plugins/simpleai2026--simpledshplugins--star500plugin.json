@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "SimpleAI2026/SimpleDSHPlugins/Star500Plugin",
+  "name": "Star500Plugin",
+  "repository": "https://github.com/SimpleAI2026/SimpleDSHPlugins",
+  "category": "tools",
+  "description": {
+    "en": "Curated plugin market panel that lists DeepSeek Harness plugins with more than 500 GitHub Stars, with category filters, search, a detail dialog, and install.",
+    "zh": "「精选插件」面板，列出 GitHub Stars 大于 500 的 DeepSeek Harness 插件，支持分类筛选、搜索、详情弹窗和安装。"
+  },
+  "added": "2026-12-15"
+}
