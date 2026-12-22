@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "octer-ai/octer-ads-dsh",
+  "name": "octer-ads-dsh",
+  "repository": "https://github.com/octer-ai/octer-ads-dsh",
+  "category": "tools",
+  "description": {
+    "en": "Review campaign spend, clicks and conversions in the Harness sidebar and compare date ranges in chat for Google Ads, Meta Ads, Amazon Ads, TikTok Ads, Microsoft Ads and GPT Ads through OCTER.",
+    "zh": "通过 OCTER 连接 Google Ads、Meta Ads、Amazon Ads、TikTok Ads、Microsoft Ads 和 GPT Ads，在 Harness 侧栏查看各广告系列的花费、点击和转化，在对话中对比不同周期的投放表现。"
+  },
+  "added": "2026-12-22"
+}
