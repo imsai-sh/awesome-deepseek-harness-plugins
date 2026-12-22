@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "wildcrane-ai/wildcrane/plugins/dsh",
+  "name": "wildcrane-dsh",
+  "repository": "https://github.com/wildcrane-ai/wildcrane",
+  "category": "workflow",
+  "description": {
+    "en": "Builds a Personal AI Studio from a ~50-line STUDIO.md definition with scoped skills, visual intermediate Previews, and cross-device review on desktop and phone while running locally via DeepSeek Harness.",
+    "zh": "基于约 50 行 STUDIO.md 定义搭出个人 AI 工作室，提供专属 Skill、可视化中间 Preview 与电脑/手机跨端审阅，复用本地 DeepSeek Harness 执行。"
+  },
+  "added": "2026-12-22"
+}
