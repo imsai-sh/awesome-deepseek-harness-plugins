@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "anfreshman/dsh-soul-fish",
+  "name": "dsh-soul-fish",
+  "repository": "https://github.com/anfreshman/dsh-soul-fish",
+  "category": "memory",
+  "description": {
+    "en": "Local-first cross-platform bookmark persona analyzer, virtual fish companion, personal MCP memory server, and Agent Autoloop Kanban board.",
+    "zh": "本地优先的跨平台收藏夹画像分析器、桌面进化电子鱼伴侣、个人 MCP 记忆服务与 Agent Autoloop 并发任务看板。"
+  },
+  "added": "2026-12-11"
+}
