@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Emerson01073/dsh-deepsleep",
+  "name": "dsh-deepsleep",
+  "repository": "https://github.com/Emerson01073/dsh-deepsleep",
+  "category": "workflow",
+  "description": {
+    "en": "Independent sleep hub for an always-online agent: she decides when to nap or sleep; group chats do not wake her while private messages can; an optional desktop pet sleeps and wakes with her; insomnia, sleep debt and morning grogginess are recorded as facts. Runs on its own and connects to dsh-feiyu-life (via the adapter), a desktop pet or the QQ bridge when they are installed.",
+    "zh": "给常驻 agent 的独立睡眠中枢：她自己决定打盹或夜觉，群聊不唤醒、私聊可叫醒，桌宠可选地跟着睡与醒；失眠、睡眠债和起床气按事实记账。可独立运行，装有 dsh-feiyu-life（经适配包）、桌面宠物或 QQ 桥接时自动对接。"
+  },
+  "added": "2026-12-23"
+}
