@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "superlc/dsh-plugin-skybridge",
+  "name": "Skybridge",
+  "repository": "https://github.com/superlc/dsh-plugin-skybridge",
+  "category": "tools",
+  "description": {
+    "en": "macOS 14+ / Apple Silicon desktop companion for DeepSeek Harness with screen observation, OCR or image input, guidance overlays, and locally authorized mouse and keyboard actions. Preview compatibility baseline: DSH Desktop 2.0.9 / Harness 0.1.5-rc.1.",
+    "zh": "面向 macOS 14+ / Apple Silicon 的 DeepSeek Harness 桌面协作插件，提供屏幕观察、OCR 或图片输入、引导标注与本地授权的键鼠操作。预览版适配基线为 DSH Desktop 2.0.9 / Harness 0.1.5-rc.1。"
+  },
+  "added": "2026-12-23"
+}
