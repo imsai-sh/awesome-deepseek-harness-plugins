@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yuyun2000/dsh-m5stack",
+  "name": "dsh-m5stack",
+  "repository": "https://github.com/yuyun2000/dsh-m5stack",
+  "category": "tools",
+  "description": {
+    "en": "Adds five M5Stack skills and the official M5Stack documentation MCP to DeepSeek Harness. Covers documentation lookup and FAE answers, UIFlow2 MicroPython development and embedded UI design, read-only public M5Burner firmware discovery, and firmware checks in a desktop browser simulator. It does not flash hardware; automated firmware queries require Python, Playwright and a browser.",
+    "zh": "为 DeepSeek Harness 增加五个 M5Stack 技能和 M5Stack 官方文档 MCP，覆盖文档检索与 FAE 问答、UIFlow2 MicroPython 开发与嵌入式界面设计、只读的 M5Burner 公开固件查询，以及桌面浏览器模拟器中的固件验证。插件不烧录硬件；自动固件查询需要 Python、Playwright 和浏览器。"
+  },
+  "added": "2026-12-23"
+}
