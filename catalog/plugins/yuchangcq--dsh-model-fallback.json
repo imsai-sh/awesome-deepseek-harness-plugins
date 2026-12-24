@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yuchangcq/dsh-model-fallback",
+  "name": "dsh-model-fallback",
+  "repository": "https://github.com/yuchangcq/dsh-model-fallback",
+  "category": "model",
+  "description": {
+    "en": "Continues a failed DSH session turn on configured backup models, with a settings page for per-model switch limits, default fallback, trigger filters, local policy simulation and owner-scoped session notices.",
+    "zh": "模型请求失败时，在同一 DSH 会话中改用配置的备用模型继续任务。提供策略设置页，支持按模型设置切换次数、默认兜底、触发条件筛选、本地策略模拟和仅所有者可读的会话提示。"
+  },
+  "added": "2026-12-24"
+}
