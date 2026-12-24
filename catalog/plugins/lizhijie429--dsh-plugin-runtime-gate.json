@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lizhijie429/dsh-plugin-runtime-gate",
+  "name": "dsh-plugin-runtime-gate",
+  "repository": "https://github.com/lizhijie429/dsh-plugin-runtime-gate",
+  "category": "tools",
+  "description": {
+    "en": "Runtime verification gate for DSH plugins: installs a packed artifact in an isolated headless profile with a mock LLM, checks hooks, fs intents, lifecycle events, tools and scenarios, and emits hash-bound receipts and a compatibility matrix.",
+    "zh": "DSH 插件运行时门禁：在隔离 headless profile 中用 Mock LLM 安装运行打包产物，检查 Hook、文件系统 intent、生命周期、工具与作者场景，输出哈希绑定收据与兼容性矩阵。"
+  },
+  "added": "2026-12-24"
+}
