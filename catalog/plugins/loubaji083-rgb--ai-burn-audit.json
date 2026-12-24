@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "loubaji083-rgb/ai-burn-audit",
+  "name": "ai-burn-audit",
+  "repository": "https://github.com/loubaji083-rgb/ai-burn-audit",
+  "category": "tools",
+  "description": {
+    "en": "Zero-dependency local forensic auditor for Claude Code, Codex & MCP token burn, Prompt Cache drops & API relay billing, with Chinese DSH settings UI and 5 native tools.",
+    "zh": "零第三方依赖的本地 AI 编程账单法医与 Prompt Cache 断链诊断仪：内置 DSH 中文设置面板与 5 个原生工具，支持中转站丢缓存实测、MCP 排雷与脱敏体检卡导出。"
+  },
+  "added": "2026-12-24"
+}
