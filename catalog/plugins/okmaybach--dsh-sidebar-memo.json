@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "okmaybach/dsh-sidebar-memo",
+  "name": "dsh-sidebar-memo",
+  "repository": "https://github.com/okmaybach/dsh-sidebar-memo",
+  "category": "ui",
+  "description": {
+    "en": "A sidebar memo for DeepSeek Harness with inline-editable deadline-sorted to-dos, fixed-height Sparks cards that float open into a scrollable editor, a footer that keeps the nearest deadline visible, and locally rendered PNG share cards.",
+    "zh": "DeepSeek Harness 侧栏备忘录，待办可按截止时间自动排序并原地编辑；“灵光一现”采用固定高度卡片，点击浮起后可滚动查看全文并编辑；侧栏常驻最近截止时间，还可在本地生成 PNG 分享卡片。"
+  },
+  "added": "2026-12-24"
+}
