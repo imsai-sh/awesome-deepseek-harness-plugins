@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Emerson01073/dsh-feiyu-deepsleep-adapter",
+  "name": "dsh-feiyu-deepsleep-adapter",
+  "repository": "https://github.com/Emerson01073/dsh-feiyu-deepsleep-adapter",
+  "category": "tools",
+  "description": {
+    "en": "Adapter between dsh-feiyu-life and dsh-deepsleep: publishes feiyu-life vitality signals (energy, sleep debt, stress, social need) as a contract file that dsh-deepsleep reads. Requires dsh-feiyu-life to take effect; without it, dsh-deepsleep falls back to its own local estimate.",
+    "zh": "dsh-feiyu-life 与 dsh-deepsleep 之间的适配包：把 feiyu-life 的精力、睡眠债、压力、社交需求整理成契约文件，供 dsh-deepsleep 读取。需要安装 dsh-feiyu-life 才生效；没有安装时 dsh-deepsleep 会自动回退到本地推算。"
+  },
+  "added": "2026-12-23"
+}
