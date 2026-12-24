@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "okmaybach/dsh-sidebar-memo",
+  "name": "dsh-sidebar-memo",
+  "repository": "https://github.com/okmaybach/dsh-sidebar-memo",
+  "category": "ui",
+  "description": {
+    "en": "A sidebar memo for DeepSeek Harness with deadline-sorted to-dos, an idea inbox, a footer that keeps the nearest deadline visible, and locally rendered PNG share cards.",
+    "zh": "DeepSeek Harness 侧栏备忘录，提供按截止时间自动排序的待办、创新点记录、常驻侧栏的最近截止时间和本地生成的 PNG 分享卡片。"
+  },
+  "added": "2026-12-24"
+}
