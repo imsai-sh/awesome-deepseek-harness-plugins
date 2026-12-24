@@ -1,0 +1,12 @@
+{
+    "id":  "yuchangcq/dsh-quick-publish",
+    "name":  "dsh-quick-publish",
+    "repository":  "https://github.com/yuchangcq/dsh-quick-publish",
+    "description":  {
+                        "en":  "Provides opt-in preflight checks, archive comparison, and community catalog drafts for publishing DSH plugins, skills, and MCP servers.",
+                        "zh":  "为发布 DSH 插件、Skill 和 MCP 提供经用户确认的预检、制品比对和社区目录草稿。"
+                    },
+    "added":  "2026-12-24",
+    "category":  "skill",
+    "$schema":  "../schema/plugin.schema.json"
+}
