@@ -5,8 +5,8 @@
   "repository": "https://github.com/exoticknight/dsh-just-chat",
   "category": "ui",
   "description": {
-    "en": "One-click native conversations with independent workspaces for DeepSeek Harness.",
-    "zh": "为 DeepSeek Harness 提供一键原生对话和独立工作区。"
+    "en": "Open a native DSH conversation from Home or the sidebar, creating or reusing a matching workspace and reopening an existing blank session.",
+    "zh": "从首页或侧栏一键进入 DSH 原生会话，自动创建或复用同名工作区，并优先回到已有的空白会话。"
   },
   "added": "2026-09-23"
 }
