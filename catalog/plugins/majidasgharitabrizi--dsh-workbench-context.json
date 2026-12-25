@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "MajidAsghariTabrizi/dsh-workbench-context",
+  "name": "dsh-workbench-context",
+  "repository": "https://github.com/MajidAsghariTabrizi/dsh-workbench-context",
+  "category": "tools",
+  "description": {
+    "en": "Selects definitions, callers and related tests for one symbol within file and byte limits, following imports and aliases.",
+    "zh": "在文件数量和字节预算内，为指定符号筛选定义、调用位置和相关测试，并跟随 import 与别名。"
+  },
+  "added": "2026-12-22"
+}
