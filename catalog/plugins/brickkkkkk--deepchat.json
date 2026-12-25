@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Brickkkkkk/DeepChat",
+  "name": "DeepChat",
+  "repository": "https://github.com/Brickkkkkk/DeepChat",
+  "category": "session",
+  "description": {
+    "en": "Adds direct and group chats with unread counts to the DSH sidebar on Apple silicon Macs and Windows x64. Desktop users can also pair for P2P text chat without an account.",
+    "zh": "在 DSH 侧栏与好友私聊、群聊并查看未读数。支持 Apple 芯片 Mac 和 Windows x64，两台电脑可免注册配对进行点对点文字聊天。"
+  },
+  "added": "2026-12-25"
+}
