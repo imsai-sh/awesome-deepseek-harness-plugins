@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "PolarisZMA/dhv-read-aloud",
+  "name": "dhv-read-aloud",
+  "repository": "https://github.com/PolarisZMA/dhv-read-aloud",
+  "category": "tools",
+  "description": {
+    "en": "Adds a read-aloud button beside DeepSeek Harness answers, speaking the selected answer through the local DHV desktop app. When DHV is not installed, the button opens an installer panel that downloads the DHV Windows release from GitHub, verifies its SHA256, extracts it and launches it.",
+    "zh": "在 DeepSeek Harness 回答旁增加「朗读」按钮，把选中的回答交给本机 DHV 桌面端念出来；本机未安装 DHV 时，点喇叭会弹出安装面板，可一键从 GitHub 下载 DHV Windows 发布包、校验 SHA256、解压并启动。"
+  },
+  "added": "2026-12-25"
+}
