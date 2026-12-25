@@ -5,8 +5,8 @@
   "repository": "https://github.com/exoticknight/dsh-system1",
   "category": "tools",
   "description": {
-    "en": "Structured decisions and evidence location for DeepSeek Harness agents and plugins. Classify, filter, or score with providers including Decider via meraGPT; optionally highlight matching text or locate objects in an image.",
-    "zh": "为 DeepSeek Harness 的 Agent 和插件提供结构化判断与证据定位。可通过包括 meraGPT 的 Decider 在内的提供方进行分类、筛选或评分，也可按需高亮匹配文字或定位图片中的物体。"
+    "en": "Structured model decisions, evidence localization across text, images and video, and typed text field extraction for DeepSeek Harness agents and plugins. Supported inputs and local or hosted inference depend on the operation and model.",
+    "zh": "为 DeepSeek Harness 的 Agent 和插件提供结构化决策（分类、选择和评分）、证据定位（文本、图像和视频）及文本字段提取。支持本地和托管模型，输入能力及推理位置因操作和模型而异。"
   },
   "added": "2026-10-15"
 }
