@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ShBxy/dsh-longrun-kit/plugins/dsh-mails-dev",
+  "name": "dsh-mails-dev",
+  "repository": "https://github.com/ShBxy/dsh-longrun-kit",
+  "category": "tools",
+  "description": {
+    "en": "Adds five mails.dev mailbox tools to DeepSeek Harness: mail_status reports the mailbox, monthly send allowance, and credential health; mail_send sends plain-text and/or HTML mail; mail_inbox lists or searches received/sent mail; mail_read reads a message and derives plain text from HTML-only mail; mail_wait_code long-polls for a verification code. Requires a mails.dev mailbox and API key.",
+    "zh": "为 DeepSeek Harness 添加五个 mails.dev 邮箱工具：mail_status 查看邮箱、每月发送配额和凭据状态；mail_send 发送纯文本和/或 HTML 邮件；mail_inbox 列出或搜索收件及已发送邮件；mail_read 读取邮件，并从仅 HTML 邮件提取纯文本；mail_wait_code 长轮询等待验证码。需要有 mails.dev 邮箱及 API key。"
+  },
+  "added": "2026-12-25"
+}
