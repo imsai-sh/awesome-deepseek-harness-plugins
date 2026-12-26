@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "agent-shells/powershell-skills",
+  "name": "powershell-skills",
+  "repository": "https://github.com/agent-shells/powershell-skills",
+  "category": "skill",
+  "description": {
+    "en": "PowerShell skills and guardrails for AI agents on Windows: safe command shapes, allowlisted read-only cmdlets, bounded external command execution, failure classification, and a pattern catalog.",
+    "zh": "面向 Windows 上 AI agent 的 PowerShell 技能与护栏：安全命令形态、白名单只读 cmdlet、受控的外部命令执行、失败分类与模式目录。"
+  },
+  "added": "2026-12-21"
+}
