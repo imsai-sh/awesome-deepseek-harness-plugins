@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "GamePlayer-1001/DSH-Mobile-Agent-Remote",
+  "name": "DSH-Mobile-Agent-Remote",
+  "repository": "https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote",
+  "category": "ui",
+  "description": {
+    "en": "Phone console for DeepSeek Harness: send tasks, watch progress, receive notifications and approve actions from an iPhone, iPad or Android device, over the LAN, P2P or an optional relay.",
+    "zh": "DeepSeek Harness 的手机控制台：在 iPhone、iPad 或 Android 上派任务、看进度、收通知、审批操作，可走局域网、P2P 或可选的中继。"
+  },
+  "added": "2026-12-03"
+}
