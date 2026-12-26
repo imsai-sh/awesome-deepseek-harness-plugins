@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Songsong13667288759/six-way-reconcile",
+  "name": "six-way-reconcile",
+  "repository": "https://github.com/Songsong13667288759/six-way-reconcile",
+  "category": "workflow",
+  "description": {
+    "en": "Local reconciliation and audit toolkit for DeepSeek Harness: 13 tools covering six-dimension reconciliation (connection, entity index, asset integrity, reports, scope layers, ownership & compliance), T0 Clear / T0 Settle with six Token-named insight ledgers, four six-ledger tie-out groups, variance root-cause attribution with an OLS trend forecast and 90% interval, and release-readiness scoring with a Markdown/JSON/ZIP evidence pack. Runs offline on Node.js 20+ and the Python 3.9+ standard library with no npm dependencies and no network calls; writes only declared outputs inside the workspace the user passes. Readiness and security modules are local self-assessments, not certifications.",
+    "zh": "面向 DeepSeek Harness 的本地对账与审计工具包：13 个工具，覆盖六维度核对（连接、实体索引、资产完整性、报告、范围分层、归属与合规）、T0清/T0结与六本 Token 命名洞察账本、四组六本账勾稽、差异根因归因与最小二乘趋势预测（90% 区间），以及发行就绪度评分与 Markdown/JSON/ZIP 证据包。离线运行，仅需 Node.js 20+ 与 Python 3.9+ 标准库，无 npm 依赖、无网络调用，只在用户传入的工作区内写入声明的输出。就绪度与安全模块为本地自评，不是认证。"
+  },
+  "added": "2026-12-26"
+}
