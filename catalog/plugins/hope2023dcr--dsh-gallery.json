@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Hope2023Dcr/dsh-gallery",
+  "name": "dsh-gallery",
+  "repository": "https://github.com/Hope2023Dcr/dsh-gallery",
+  "category": "ui",
+  "description": {
+    "en": "Shows the images, files and media an agent produces in a DSH right-sidebar gallery as soon as they are written to disk, keeps today's outputs on top, and adds region annotation, frame capture, before/after comparison and ComfyUI-compatible RGBA mask export, all locally with no automatic sending.",
+    "zh": "在 DSH 右侧栏实时显示 Agent 产出的图片、文件与音视频，写盘即见，「今日产出」置顶；附带框选批注、截帧、前后对比与 ComfyUI 可直接使用的 RGBA 遮罩导出，全程本地、不自动发送。"
+  },
+  "added": "2026-12-26"
+}
