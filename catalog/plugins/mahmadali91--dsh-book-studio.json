@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "mahmadali91/dsh-book-studio",
+  "name": "dsh-book-studio",
+  "repository": "https://github.com/mahmadali91/dsh-book-studio",
+  "category": "workflow",
+  "description": {
+    "en": "Book Studio adds 12 slash commands to DeepSeek Harness for working with books: /bookall, /bookdeep, /mindmap, /comic, /onepager, /flashcards, /weekplan, /quiz, /booktranslate, /bookimport, /bookexport and /bookhelp. /bookall chains EPUB import, deep analysis, six visual study materials, validation and local export. It handles MathML formulas, SVG diagrams and images from EPUB, translates into ru, en, zh, ar or fa, exports checked HTML/PNG/PDF and writes Obsidian-ready Markdown. No external API key is required; needs Node.js 22+ and DSH ^0.3.0-rc.5. PNG/PDF and Mermaid rendering need local Chrome/Chromium.",
+    "zh": "Book Studio 为 DeepSeek Harness 提供 12 个处理书籍的斜杠命令：/bookall、/bookdeep、/mindmap、/comic、/onepager、/flashcards、/weekplan、/quiz、/booktranslate、/bookimport、/bookexport 和 /bookhelp。/bookall 可串联 EPUB 导入、深度分析、六类学习材料、校验与本地导出。它可提取 EPUB 中的 MathML 公式、SVG 图表和图片，支持 ru、en、zh、ar、fa 翻译，导出经校验的 HTML/PNG/PDF，并生成可供 Obsidian 使用的 Markdown。无需外部 API 密钥；需要 Node.js 22+ 和 DSH ^0.3.0-rc.5，PNG/PDF 与 Mermaid 渲染需要本机 Chrome/Chromium。"
+  },
+  "added": "2026-12-26"
+}
