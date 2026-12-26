@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "TokenRhythm/jev-router/adapters/dsh",
+  "name": "JEV Router",
+  "repository": "https://github.com/TokenRhythm/jev-router",
+  "category": "tools",
+  "description": {
+    "en": "JEV Auto uses the paid TokenRhythm JEV API to select a configured model within one provider for each user turn.",
+    "zh": "选择 JEV Auto 后，基元律动 JEV API 按任务复杂度在同一供应商的候选模型中选模。需要有调用权限的付费 API 密钥。"
+  },
+  "added": "2026-12-26"
+}
