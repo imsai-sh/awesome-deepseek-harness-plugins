@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zuoyunlai/dsh-daylens",
+  "name": "dsh-daylens",
+  "repository": "https://github.com/zuoyunlai/dsh-daylens",
+  "category": "tools",
+  "description": {
+    "en": "Tracks Windows foreground-window activity locally and generates daily statistics, optional AI reports and behavioral portraits, and usage reminders.",
+    "zh": "记录 Windows 前台窗口使用情况，生成本地每日统计、可选 AI 日报与行为画像，并提供使用提醒。"
+  },
+  "added": "2026-12-16"
+}
