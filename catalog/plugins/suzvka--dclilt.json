@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "suzvka/DClilt",
+  "name": "dsh-dclilt",
+  "repository": "https://github.com/suzvka/DClilt",
+  "category": "tools",
+  "description": {
+    "en": "SVS singing for chat agents: learn a MIDI score into a local song library, then let the agent inspect, edit and sing it, with a shared web panel.",
+    "zh": "给聊天 agent 用的歌声合成（SVS）：把 MIDI 曲谱学进本地曲库，让 agent 改词、分行、变调并直接唱出来，附带共享曲库面板。"
+  },
+  "added": "2026-12-19"
+}
