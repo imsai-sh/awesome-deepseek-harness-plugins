@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "realmcu/dsh-honeygui-designer",
+  "name": "dsh-honeygui-designer",
+  "repository": "https://github.com/realmcu/dsh-honeygui-designer",
+  "category": "ui",
+  "description": {
+    "en": "HoneyGUI designer in the DeepSeek Harness right sidebar: edit local .hml projects, validate HML and generate C sources.",
+    "zh": "DeepSeek Harness 右侧栏中的 HoneyGUI 设计器：编辑本机 .hml 工程，校验 HML 并生成 C 源码。"
+  },
+  "added": "2026-12-27"
+}
