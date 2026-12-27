@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "kuznecov-anatoliy/dsh-memories-ak",
+  "name": "dsh-memories-ak",
+  "repository": "https://github.com/kuznecov-anatoliy/dsh-memories-ak",
+  "category": "memory",
+  "description": {
+    "en": "Session memory for DeepSeek Harness: one-to-one named memory sessions, a SQLite/FTS5 archive of conversation text, agent-maintained MEMORY_*.md dashboards, and a memories tool with guarded read-only SQL.",
+    "zh": "DeepSeek Harness 的会话记忆插件：按名称建立一对一的会话记忆，将对话文本归档到 SQLite/FTS5，由智能体维护 MEMORY_*.md 仪表盘，并提供带只读 SQL 防护的 memories 工具。"
+  },
+  "added": "2026-12-26"
+}
