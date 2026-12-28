@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "WilShi/dsh-voxi",
+  "name": "dsh-voxi",
+  "repository": "https://github.com/WilShi/dsh-voxi",
+  "category": "voice",
+  "description": {
+    "en": "Voxi — hands-free voice chat for DeepSeek Harness with cloud or local STT/TTS: configurable cloud providers, optional offline Paraformer/SenseVoice recognition and MeloTTS/VITS speech, custom model directories, auto-send, spoken replies and voice barge-in.",
+    "zh": "Voxi 语音 — 面向 DeepSeek Harness 的免手语音对话插件：支持云端或本地 STT/TTS，可自定义云端服务商，可选下载离线 Paraformer/SenseVoice 识别与 MeloTTS/VITS 朗读，支持自定义模型目录、自动发送、逐句朗读与语音打断。"
+  },
+  "added": "2026-12-27"
+}
