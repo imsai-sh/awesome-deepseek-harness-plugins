@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zyfgg-666/dsh-whale-live",
+  "name": "dsh-whale-live",
+  "repository": "https://github.com/zyfgg-666/dsh-whale-live",
+  "category": "fun",
+  "description": {
+    "en": "Danmaku live-stream overlay for DeepSeek Harness: agent activity becomes floating comments in 11 styles, hosted by a blue whale reporting balance and per-round income.",
+    "zh": "DeepSeek Harness 弹幕直播间：Agent 活动变成 11 种样式的飘屏弹幕，蓝鲸主播播报余额与每轮收入。"
+  },
+  "added": "2026-12-28"
+}
