@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "phoenixyun/dsh-feishu-group",
+  "name": "dsh-feishu-group",
+  "repository": "https://github.com/phoenixyun/dsh-feishu-group",
+  "category": "notify",
+  "description": {
+    "en": "Feishu (Lark) channel for DeepSeek Harness: groups-first. Say 「建个群」 and it creates a Feishu group bound to the current DSH session, so one project keeps one conversation while teammates can watch; private chat stays the control room for listing, switching, cancelling and self-checking sessions. Assistant replies stream into a single card (thinking visible while it runs, each new segment replaces the previous one, long output folds into an attention window), permission prompts and questions are answered on the phone, and files move both ways. Zero third-party runtime dependencies; credentials stay in lark-cli. MIT.",
+    "zh": "飞书（Lark）群聊渠道，群聊优先：说「建个群」就建群并绑定当前 DSH 会话，一个项目一个群、上下文不串，同事还能围观；私聊当总控台，负责列会话、切会话、中断、自检。回复以单张卡片流式推送（思考过程实时可见、新段落替换旧段落、超长自动折叠成注意力窗口），权限审批与选择题在手机上作答，文件双向。零第三方运行时依赖，凭据保存在 lark-cli 里，MIT。"
+  },
+  "added": "2026-12-13"
+}
