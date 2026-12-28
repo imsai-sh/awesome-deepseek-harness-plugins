@@ -1,0 +1,12 @@
+{
+    "$schema":  "../schema/plugin.schema.json",
+    "id":  "2638920704/dsh-maoxuan-workbench",
+    "name":  "dsh-maoxuan-workbench",
+    "repository":  "https://github.com/2638920704/dsh-maoxuan-workbench",
+    "category":  "workflow",
+    "description":  {
+                        "en":  "Offline Maoxuan method workbench with full-text search over an optional local source archive and nine editorial method cards. An opt-in task command board records method choices, splits work into managed subagent tickets with acceptance criteria, checks submissions in the tool layer, and provides a read-only board. State stays local; source texts are not bundled and memory databases are not modified.",
+                        "zh":  "提供离线毛选方法工作台，可在可选的本地归档中检索原文并阅读九张编辑方法卡；另提供显式启用的任务指挥台，记录方法选择，把工作拆成带验收项的受管子智能体工单，在工具层检查提交结果，并提供只读看板。状态保存在本地，插件不分发原文，也不写入记忆库。"
+                    },
+    "added":  "2026-12-28"
+}
