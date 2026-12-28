@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "DanMo661/dsh-visor",
+  "name": "dsh-visor",
+  "repository": "https://github.com/DanMo661/dsh-visor",
+  "category": "ui",
+  "description": {
+    "en": "Composer telemetry HUD (rolling TPS, multi-provider session cost ledger, cache hit, context alerts, Visor Settings), ZCode-style saved workflows (/workflow hub, run cards, SSE timeline drawer), two-pane model picker with effort slider, GLM quota rings, subagent status capsules, and colored permission modes.",
+    "zh": "DSH 输入区极光状态条（滚动 TPS、多厂商分段花费账本、缓存命中、上下文告警与 Visor 设置）、ZCode 风格已保存工作流中心与运行卡（/workflow 与 SSE 时间线抽屉）、双栏模型面板与思考滑杆、GLM 额度双环、子智能体状态胶囊及权限配色。"
+  },
+  "added": "2026-12-28"
+}
