@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "QuoteMem/QuoteMem",
+  "name": "QuoteMem",
+  "repository": "https://github.com/QuoteMem/QuoteMem",
+  "category": "memory",
+  "description": {
+    "en": "Saves conversations to a local QuoteMem service and recalls memories with the exact words they came from in DeepSeek Harness.",
+    "zh": "将对话保存到本机的 QuoteMem 服务，在 DeepSeek Harness 中回忆往事时可查看每条记忆对应的原话。"
+  },
+  "added": "2026-12-28"
+}
