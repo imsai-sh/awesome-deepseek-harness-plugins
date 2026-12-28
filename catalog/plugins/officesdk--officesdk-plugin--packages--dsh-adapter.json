@@ -5,8 +5,8 @@
   "repository": "https://github.com/officesdk/officesdk-plugin",
   "category": "tools",
   "description": {
-    "en": "The OfficeSDK 1.0.7 plugin adds native Office editors to DeepSeek Harness. You and your AI agent can edit Word documents, Excel workbooks, and PowerPoint slide decks and review changes in place. To install it in DeepSeek Harness Desktop, open Plugins, choose Add plugin, enter @officesdk/officesdk-plugin-dsh, then choose Enable now after installation.",
-    "zh": "OfficeSDK 1.0.7 插件给 DeepSeek Harness 装上原生 Office 编辑器。你可以与 AI 一起编辑 Word 文稿、Excel 表格和 PowerPoint 幻灯片，在原位置核对修改。在 DeepSeek Harness 桌面端打开「插件 → 添加插件」，输入 @officesdk/officesdk-plugin-dsh，安装完成后点击「立即启用」。"
+    "en": "OfficeSDK 1.0.14 adds Word, Excel, and PowerPoint editors to DeepSeek Harness. It checks new files when you save and lets you sync changes across linked files. In DeepSeek Harness Desktop, go to Plugins → Add plugin and enter @officesdk/officesdk-plugin-dsh@1.0.14.",
+    "zh": "OfficeSDK 1.0.14 为 DeepSeek Harness 提供 Word、Excel 和 PPT 编辑器。保存新稿时自动检查排版、公式和文件结构，还能在关联文件之间同步更新。在桌面端「插件 → 添加插件」中输入 @officesdk/officesdk-plugin-dsh@1.0.14 即可安装。"
   },
   "added": "2026-11-25"
 }
