@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Big-Dao/dsh-plugin-wsl-env",
+  "name": "dsh-plugin-wsl-env",
+  "repository": "https://github.com/Big-Dao/dsh-plugin-wsl-env",
+  "category": "dev",
+  "description": {
+    "en": "Runs DeepSeek Harness Desktop sessions for Windows inside a WSL 2 distro: the agent gets a POSIX login shell instead of PowerShell/cmd, file access reads the distro's ext4 filesystem directly, the GUI terminal opens inside the distro, and confined commands run under bubblewrap in a systemd user scope that fails closed when bubblewrap is missing. Includes a sidebar policy panel, denyReads path hiding, a /wsl-doctor command and a per-session environment picker. MIT, zh/en docs, published to npm as dsh-plugin-wsl-env.",
+    "zh": "把 Windows 版 DeepSeek Harness 桌面端会话放进 WSL 2 发行版运行：模型拿到 POSIX 登录 shell 而非 PowerShell/cmd，文件直读发行版的 ext4 文件系统，GUI 终端在发行版内打开，受限命令在 bubblewrap + systemd 用户 scope 中运行，缺少 bubblewrap 时失败关闭。附侧边栏策略面板、denyReads 路径隐藏、/wsl-doctor 诊断命令与按会话选择环境。MIT，中英文档，已发布到 npm（dsh-plugin-wsl-env）。"
+  },
+  "added": "2026-12-29"
+}
