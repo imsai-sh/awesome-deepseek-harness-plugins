@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "miaoyuanxyz/dsh-myxyz",
+  "name": "dsh-myxyz",
+  "repository": "https://github.com/miaoyuanxyz/dsh-myxyz",
+  "category": "memory",
+  "description": {
+    "en": "A DeepSeek Harness bundle that adds global memory rules, the 4/6/7 experience shortcuts, sound and system-notification reminders, an avatar-menu Restart entry on Desktop, a first-run letter, and an optional Windows GitHub-only proxy. Requires DSH ^0.4.0-rc.1; the GitHub proxy is Windows-only.",
+    "zh": "DeepSeek Harness 插件包：提供全局记忆规则、4/6/7 经验快捷方式、声音与系统通知提醒、桌面版头像菜单重启入口、首启信，以及可选的 Windows GitHub 专用代理。需要 DSH ^0.4.0-rc.1；GitHub 代理仅支持 Windows。"
+  },
+  "added": "2026-12-29"
+}
