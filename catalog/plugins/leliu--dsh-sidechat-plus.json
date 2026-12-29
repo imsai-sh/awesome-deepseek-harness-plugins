@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "leliu/dsh-sidechat-plus",
+  "name": "dsh-sidechat-plus",
+  "repository": "https://github.com/leliu/dsh-sidechat-plus",
+  "category": "session",
+  "description": {
+    "en": "Quote side conversations, return to a branch’s source and track messages and replies across Harness Desktop sessions.",
+    "zh": "在 Harness Desktop 中引用侧聊消息，返回分支来源，跟踪跨会话投递与回信。"
+  },
+  "added": "2026-12-13"
+}
