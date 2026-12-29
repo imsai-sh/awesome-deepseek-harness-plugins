@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "HPchick/dsh-dedicated-autocompressor",
+  "name": "dsh-dedicated-autocompressor",
+  "repository": "https://github.com/HPchick/dsh-dedicated-autocompressor",
+  "category": "session",
+  "description": {
+    "en": "Automatically compacts DSH conversations with editable summaries and one-request recall. The rewritten token counter uses the official DeepSeek Flash and V4 Pro vocabularies and accounts for message formatting and tool calls to improve input estimates. It reports separate counts for Han characters and English letters.",
+    "zh": "自动压缩 DSH 会话，支持编辑摘要和单次召回原文。重写的 token 计数器采用 DeepSeek Flash 和 V4 Pro 官方词表，计入消息格式和工具调用开销，提高输入量估算精度，并分别统计汉字和英文字母对应的 token 数。"
+  },
+  "added": "2026-12-18"
+}
