@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zyfgg-666/dsh-skin-wanzhou",
+  "name": "dsh-skin-wanzhou",
+  "repository": "https://github.com/zyfgg-666/dsh-skin-wanzhou",
+  "category": "theme",
+  "description": {
+    "en": "Zenless Zone Zero Sunbringer skin: official + credited fan wallpapers, 10 dynamic video wallpapers, custom wallpaper upload, street-style components with DIY hazard tape, and an interactive pendant widget showing round cost + DeepSeek balance.",
+    "zh": "绝区零挽昼皮肤：官方+同人署名壁纸、10 张动态壁纸、自定义壁纸上传、街头风组件与警示带 DIY、拉挂坠跳出 wink 看板显示本轮花费与 DeepSeek 余额。"
+  },
+  "added": "2026-12-29"
+}
