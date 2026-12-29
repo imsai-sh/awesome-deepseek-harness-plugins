@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zhangmuchangqing/api-detect",
+  "name": "API Detect",
+  "repository": "https://github.com/zhangmuchangqing/api-detect",
+  "category": "dev",
+  "description": {
+    "en": "Discover models, test API connectivity and latency, diagnose failures, and add verified models to DeepSeek Harness.",
+    "zh": "发现模型、检测 API 可用性与响应速度、诊断故障，并将已验证模型添加到 DeepSeek Harness。"
+  },
+  "added": "2026-12-18"
+}
