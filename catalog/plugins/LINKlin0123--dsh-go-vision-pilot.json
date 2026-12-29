@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "LINKlin0123/dsh-go-vision-pilot",
+  "name": "dsh-go-vision-pilot",
+  "repository": "https://github.com/LINKlin0123/dsh-go-vision-pilot",
+  "category": "tools",
+  "description": {
+    "en": "Pure-vision Android touch agent for dsh-go (adapted from Opensky action model: 0-1000 grid, effect side-effect gating, anti-repeat). Designed for games, self-rendered players and canvas UIs without accessibility nodes; normal readable screens should use native phone control.",
+    "zh": "面向 dsh-go 的 Android 纯视觉触屏工具（移植 Opensky 动作规范：0–1000 网格坐标、effect 副作用分级、防死循环）。适合游戏、自绘播放器、纯画布等无无障碍节点的界面；普通可读控件页面建议使用原生手机操控。"
+  },
+  "added": "2026-12-25"
+}
