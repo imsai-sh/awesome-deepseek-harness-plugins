@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "littleGoodLuck/dsh-gamepp-lite",
+  "name": "dsh-gamepp-lite",
+  "repository": "https://github.com/littleGoodLuck/dsh-gamepp-lite",
+  "category": "tools",
+  "description": {
+    "en": "Read-only DeepSeek Harness plugin for reviewing local GamePP Lite performance records: searchable session ledger, interactive FPS / 1% Low / 0.1% Low trends with presets and up to four metrics, process snapshot hotspots, rule-based PC optimization advice, and a gamepp_lite agent tool. A redacted summary is sent to a new DSH chat only when the user clicks an AI analysis button.",
+    "zh": "只读的 DeepSeek Harness 插件，用于复盘本机游戏加加轻量版的性能记录：可搜索的场次台账、支持预设与最多四项指标的交互式帧率 / 1% Low / 0.1% Low 趋势、进程快照热点、基于本地规则的电脑优化建议，以及 gamepp_lite agent 工具。只有在用户点击 AI 分析按钮时，才会把脱敏摘要发送到一个新建的 DSH 对话。"
+  },
+  "added": "2026-12-30"
+}
