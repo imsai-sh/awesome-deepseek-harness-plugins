@@ -1,8 +1,8 @@
 {
   "$schema": "../schema/plugin.schema.json",
-  "id": "linyufan2382628481/dsh-token-statistics",
+  "id": "Boundless-Walker/dsh-token-statistics",
   "name": "dsh-token-statistics",
-  "repository": "https://github.com/linyufan2382628481/dsh-token-statistics",
+  "repository": "https://github.com/Boundless-Walker/dsh-token-statistics",
   "category": "tools",
   "description": {
     "en": "Display official DeepSeek Platform API token usage, cost, average cost, and daily trends inside DSH NEXT, with filters for time, model, API key, and token type.",
