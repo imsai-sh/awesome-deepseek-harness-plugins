@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Vocllum/ego-spaces/plugins/dsh-ego-spaces",
+  "name": "dsh-ego-spaces",
+  "repository": "https://github.com/Vocllum/ego-spaces",
+  "category": "ui",
+  "description": {
+    "en": "Opens Ego Lite browser spaces in the DeepSeek Harness right sidebar on Linux: watch active agent tasks side by side or fullscreen, switch spaces with Alt+S, take over a tab when manual input is needed, and hand control back. Auto-discovers the local ego-browser CLI and streams frames over a short-lived mutually authenticated Unix socket without opening extra ports or registering model tools. Install via GitHub Release tarball (private package, not published to npm).",
+    "zh": "在 Linux 版 DeepSeek Harness 右侧边栏实时打开 Ego Lite 浏览器空间：边聊天边看或全屏观看 Agent 任务，Alt+S 切换空间，需要人工操作时一键接管当前标签页并交还继续执行。自动发现本机 ego-browser CLI，通过短生命周期双向认证 Unix Socket 串流画面，不另开监听端口，不注册模型工具。通过 GitHub Release tgz 安装（包标记为 private，未发布到 npm）。"
+  },
+  "added": "2026-12-30"
+}
