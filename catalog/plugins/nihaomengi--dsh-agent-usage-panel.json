@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "nihaomengi/dsh-agent-usage-panel",
+  "name": "dsh-agent-usage-panel",
+  "repository": "https://github.com/nihaomengi/dsh-agent-usage-panel",
+  "category": "session",
+  "description": {
+    "en": "A sidebar panel for local DeepSeek Harness usage, with token and cache totals, model cost estimates, session details and hourly or daily trends.",
+    "zh": "在侧栏查看本机 DeepSeek Harness 的 Token 和缓存用量、模型费用估算、会话请求明细及按小时或按天统计的趋势。"
+  },
+  "added": "2026-12-30"
+}
