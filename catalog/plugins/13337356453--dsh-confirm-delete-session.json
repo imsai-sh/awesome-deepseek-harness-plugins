@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "13337356453/dsh-confirm-delete-session",
+  "name": "dsh-confirm-delete-session",
+  "repository": "https://github.com/13337356453/dsh-confirm-delete-session",
+  "category": "session",
+  "description": {
+    "en": "Adds a Delete session action with a confirmation dialog to the session “...” menu and right-click menu. Confirming permanently removes the session's stored history plus the subagent and side conversations it created, stops its running work and cannot be undone; workspace files are kept. Requires a session persistence backend with delete support (JSONL) and DSH 0.4.x.",
+    "zh": "在会话“...”菜单和右键菜单中加入带二次确认的“删除会话”操作。确认后会永久删除该会话的存储历史及其创建的子代理和侧对话，停止正在运行的工作，操作不可撤销，但保留工作区文件。需要支持删除的会话持久化后端（JSONL）和 DSH 0.4.x。"
+  },
+  "added": "2026-12-30"
+}
