@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "no-Lord/dsh-update-changelog",
+  "name": "dsh-update-changelog",
+  "repository": "https://github.com/no-Lord/dsh-update-changelog",
+  "category": "ui",
+  "description": {
+    "en": "Adds a scrollable update changelog popover to the DeepSeek Harness Desktop update button, loaded on demand from GitHub Releases with a Chinese/English switch.",
+    "zh": "在 DeepSeek Harness 桌面版更新按钮上添加可滚动的更新日志悬浮面板，按需从 GitHub Release 拉取并支持中英文切换。"
+  },
+  "added": "2026-12-27"
+}
