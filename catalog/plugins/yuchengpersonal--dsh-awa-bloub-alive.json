@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "yuchengpersonal/dsh-awa-bloub-alive",
+  "name": "dsh-awa-bloub-alive",
+  "repository": "https://github.com/yuchengpersonal/dsh-awa-bloub-alive",
+  "category": "fun",
+  "description": {
+    "en": "A desktop pet for DeepSeek Harness that follows real Agent and Session events with official Bloub WebGL animations and a right-click appearance palette.",
+    "zh": "DeepSeek Harness 桌宠，依据真实 Agent 与 Session 事件驱动官方 Bloub WebGL 动画，并提供右键外观面板。"
+  },
+  "added": "2026-12-30"
+}
