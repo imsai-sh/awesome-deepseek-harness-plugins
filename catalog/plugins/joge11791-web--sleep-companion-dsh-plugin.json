@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "joge11791-web/sleep-companion-dsh-plugin",
+  "name": "sleep-companion-dsh-plugin",
+  "repository": "https://github.com/joge11791-web/sleep-companion-dsh-plugin",
+  "category": "skill",
+  "description": {
+    "en": "DeepSeek Harness bundle that registers the bundled sleep-companion SKILL.md via ctx.skills.register, providing a 20-minute bedtime audio companion for adults 18+.",
+    "zh": "通过 ctx.skills.register 注册随包 sleep-companion 技能的 DeepSeek Harness Bundle，面向 18 岁以上成年人的 20 分钟睡前声音陪伴。"
+  },
+  "added": "2026-12-30"
+}
