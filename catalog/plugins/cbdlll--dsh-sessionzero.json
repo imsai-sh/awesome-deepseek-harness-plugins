@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Cbdlll/dsh-sessionzero",
+  "name": "dsh-sessionzero",
+  "repository": "https://github.com/Cbdlll/dsh-sessionzero",
+  "category": "session",
+  "description": {
+    "en": "Adds a Delete session action to the sidebar session menu. Permanently removes local JSONL session records, projection cache, workspace accounting, archive and pin flags, and recursively cleans up origin=subagent descendants while preserving ordinary forks. Open, running, archived, and file-less ghost sessions can be deleted after confirmation; live agents are stopped, flushed, and detached before removal.",
+    "zh": "在侧栏会话菜单中加入“删除会话”入口。永久移除本地 JSONL 会话记录、投影缓存、工作区账本、归档与置顶标记，并递归清理 origin=subagent 后代、保留普通 fork。打开中、运行中、已归档或文件缺失的幽灵会话均可在确认后删除；删除前会停止 live Agent、flush 并卸载 Session。"
+  },
+  "added": "2026-12-17"
+}
