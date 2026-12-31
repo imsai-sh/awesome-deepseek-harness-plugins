@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "officesdk/officesdk-plugin/packages/dsh-adapter",
+  "name": "OfficeSDK",
+  "repository": "https://github.com/officesdk/officesdk-plugin",
+  "category": "tools",
+  "description": {
+    "en": "OfficeSDK 1.0.14 adds Word, Excel, and PowerPoint editors to DeepSeek Harness. It checks new files when you save and lets you sync changes across linked files. In DeepSeek Harness Desktop, go to Plugins → Add plugin and enter @officesdk/officesdk-plugin-dsh@1.0.14.",
+    "zh": "OfficeSDK 1.0.14 为 DeepSeek Harness 提供 Word、Excel 和 PPT 编辑器。保存新稿时自动检查排版、公式和文件结构，还能在关联文件之间同步更新。在桌面端「插件 → 添加插件」中输入 @officesdk/officesdk-plugin-dsh@1.0.14 即可安装。"
+  },
+  "added": "2026-11-25"
+}
