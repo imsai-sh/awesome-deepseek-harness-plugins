@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "anfreshman/dsh-skydive",
+  "name": "dsh-skydive",
+  "repository": "https://github.com/anfreshman/dsh-skydive",
+  "category": "workflow",
+  "description": {
+    "en": "Ultra-fast Skydive-style Windows desktop computer-use plugin for DeepSeek Harness with thinking disabled, streaming micro-actions, native OS transparent voice pet companion, full natural-language voice steering, and <1ms high-risk safety brake.",
+    "zh": "面向 DeepSeek Harness 的极速 Skydive 风格 Windows 桌面操控插件：强制禁思考提速、流式微指令边吐边执、系统级真透明鲸鱼娘语音桌宠、零关键字完整语音指挥与 <1ms 高危自动刹车。"
+  },
+  "added": "2026-12-17"
+}
