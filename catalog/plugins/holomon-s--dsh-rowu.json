@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "holomon-s/dsh-rowu",
+  "name": "dsh-rowu",
+  "repository": "https://github.com/holomon-s/dsh-rowu",
+  "category": "tools",
+  "description": {
+    "en": "Remote access for DeepSeek Harness: connect from your phone to continue sessions, dispatch tasks, and view results.",
+    "zh": "DeepSeek Harness 的手机远程访问：在手机上接续会话、下发任务、查看执行结果。"
+  },
+  "added": "2026-12-29"
+}
