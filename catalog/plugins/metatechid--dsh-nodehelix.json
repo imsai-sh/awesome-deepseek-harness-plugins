@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "MetatechID/dsh-nodehelix",
+  "name": "dsh-nodehelix",
+  "repository": "https://github.com/MetatechID/dsh-nodehelix",
+  "category": "model",
+  "description": {
+    "en": "NodeHelix model provider for DeepSeek Harness: DeepSeek, GLM and Seed chat models through one OpenAI-compatible API key (paid service, prepaid).",
+    "zh": "DeepSeek Harness 的 NodeHelix 模型提供方插件：用一个 OpenAI 兼容的 API 密钥使用 DeepSeek、GLM 与 Seed 对话模型（付费服务，预充值）。"
+  },
+  "added": "2026-12-23"
+}
