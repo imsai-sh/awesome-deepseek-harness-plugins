@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zexuanl070-del/dsh-intent-interpreter",
+  "name": "dsh-intent-interpreter",
+  "repository": "https://github.com/zexuanl070-del/dsh-intent-interpreter",
+  "category": "workflow",
+  "description": {
+    "en": "Adds a prompt optimizer to the DSH composer (five modes, streamed, undoable, never auto-sent) and appends a structured, advisory intent brief after each human message without changing the original.",
+    "zh": "在 DSH 输入框提供提示词优化（五种模式、流式输出、可撤销、绝不自动发送），并在每条人类消息后追加结构化「意图理解单」，原话不改。"
+  },
+  "added": "2026-12-31"
+}
