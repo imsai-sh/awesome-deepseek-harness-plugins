@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "realmcu/dsh-honeygui-designer",
+  "name": "dsh-honeygui-designer",
+  "repository": "https://github.com/realmcu/dsh-honeygui-designer",
+  "category": "ui",
+  "description": {
+    "en": "HoneyGUI designer in the DeepSeek Harness right sidebar. Edit local HoneyGUI .hml projects with a canvas, component library, property panel and component tree; changes are written back to disk. Validate HML, generate C sources and assets, build with local SCons/gcc, and inspect or drive the native simulator (widget state, tap, drag, screenshot, log). Registers honeygui_* tools; includes named design variants and a three-column design mode.",
+    "zh": "在 DeepSeek Harness 右侧面板中打开 HoneyGUI 浏览器设计器，编辑本机工程的 ui/*.hml：画布拖拽、组件库、属性面板和组件树，改动自动写回磁盘。支持 HML 校验、生成 C 代码与资源转换、调用本机 SCons/gcc 编译，以及原生仿真（控件树、点击、拖动、截图、日志）；注册 honeygui_* 工具，并提供命名设计方案和设计模式三栏布局。"
+  },
+  "added": "2027-01-01"
+}
