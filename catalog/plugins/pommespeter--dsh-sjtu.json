@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "PommesPeter/dsh-sjtu",
+  "name": "dsh-sjtu",
+  "repository": "https://github.com/PommesPeter/dsh-sjtu",
+  "category": "tools",
+  "description": {
+    "en": "Look up Shanghai Jiao Tong University timetables and Canvas assignments, search course documents with page citations, and review grading rubrics.",
+    "zh": "查询上海交通大学课表和 Canvas 作业，检索课件正文并定位页码，查看评分量规。"
+  },
+  "added": "2027-01-01"
+}
