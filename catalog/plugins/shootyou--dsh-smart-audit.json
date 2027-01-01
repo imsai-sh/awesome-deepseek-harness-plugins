@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "shootyou/DSH-Smart-Audit",
+  "name": "DSH Smart Audit",
+  "repository": "https://github.com/shootyou/DSH-Smart-Audit",
+  "category": "tools",
+  "description": {
+    "en": "Agentless Linux server security inspection over SSH with AI-assisted triage and human-approved remediation for DeepSeek Harness.",
+    "zh": "面向 DeepSeek Harness 的 Linux 服务器无代理安全巡检插件，通过 SSH 采集并支持 AI 辅助研判与人工审批修复。"
+  },
+  "added": "2026-12-26"
+}
