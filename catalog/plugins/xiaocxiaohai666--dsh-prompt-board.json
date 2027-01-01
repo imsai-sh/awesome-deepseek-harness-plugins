@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xiaocxiaohai666/dsh-prompt-board",
+  "name": "dsh-prompt-board",
+  "repository": "https://github.com/xiaocxiaohai666/dsh-prompt-board",
+  "category": "ui",
+  "description": {
+    "en": "Prompt board inside DeepSeek Harness: pick prompt terms on a canvas and run local ComfyUI workflows without leaving the conversation. Includes workflow discovery, node-group canvas, negative prompt wiring, parameters and templates. Requires a locally running ComfyUI (default http://127.0.0.1:8188). This legacy edition contains NSFW lexicons and routes; the SFW edition is published separately as dsh-prompt-board-clean.",
+    "zh": "在 DeepSeek Harness 对话页面内使用的提示词画板：在画布上从词库挑词，并直接运行本机 ComfyUI 工作流，支持工作流发现、节点分组、负面词接线、参数与模板。需要本机运行 ComfyUI（默认 http://127.0.0.1:8188）。本版含 NSFW 词表与路线；无 NSFW 内容的清爽版单独发布为 dsh-prompt-board-clean。许可证为 MIT + No Capture License (MITNC-1.1)。"
+  },
+  "added": "2027-01-01"
+}
