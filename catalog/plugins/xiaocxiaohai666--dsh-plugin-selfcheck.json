@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xiaocxiaohai666/dsh-plugin-selfcheck",
+  "name": "dsh-plugin-selfcheck",
+  "repository": "https://github.com/xiaocxiaohai666/dsh-plugin-selfcheck",
+  "category": "dev",
+  "description": {
+    "en": "Terminal-first self-check for a DeepSeek Harness install. At boot it prints every row of the loader tree (mounted, disabled, failed with exception text) to the console, then runs six install-level checks: dependency version drift, the host peer gate that names plugins refused before mounting, profile config validity, web port reachability, registered tool inventory, and optional local source drift. The report is also written to $DSH_HOME and exposed through the selfcheck_status tool. No runtime dependencies, empty inject, loopback-only network access.",
+    "zh": "终端优先的 DeepSeek Harness 安装自检插件：启动时在控制台打印整棵插件树（已挂载 / 已禁用 / 失败并附异常原因），再运行六项安装级检查——依赖版本漂移、宿主 peer 门槛拒收（点名在挂载前就被拒绝、因而不出现在插件树里的插件）、profile 配置合法性、Web 端口可达、已注册工具清单与可选的本地源码漂移；报告同时落盘并通过 selfcheck_status 工具供模型查询。无运行时依赖、inject 为空、仅访问本机 loopback。"
+  },
+  "added": "2027-01-01"
+}
