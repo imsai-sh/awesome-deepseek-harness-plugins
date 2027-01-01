@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "a-big-fish/dsh-vice-timeline",
+  "name": "dsh-vice-timeline",
+  "repository": "https://github.com/a-big-fish/dsh-vice-timeline",
+  "category": "ui",
+  "description": {
+    "en": "Adds a second sidebar column that lists recent DeepSeek Harness conversations from every workspace, with Today and All chats views, a persistent Unread inbox, confirmed Today controls, and native right-click session actions.",
+    "zh": "在 DeepSeek Harness 原生侧栏旁增加第二列，跨工作区按时间倒序列出最近对话，提供「今日对话」「所有对话」、始终保留的未读收件箱、带二次确认的今日对话控制与原生右键会话操作。"
+  },
+  "added": "2026-12-24"
+}
