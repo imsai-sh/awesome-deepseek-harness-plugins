@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xiaocxiaohai666/dsh-prompt-board-clean",
+  "name": "dsh-prompt-board-clean",
+  "repository": "https://github.com/xiaocxiaohai666/dsh-prompt-board-clean",
+  "category": "ui",
+  "description": {
+    "en": "Clean / SFW edition of the DSH prompt board: pick prompt terms on a canvas inside the conversation and run local ComfyUI workflows. No NSFW lexicons or routes; independent from the legacy dsh-prompt-board package and able to coexist with it. Requires a locally running ComfyUI (default http://127.0.0.1:8188). License: MIT + No Capture License (MITNC-1.1).",
+    "zh": "DSH 提示词画板的清爽版（无 NSFW 词表与路线）：在对话页面内的画布上选词并运行本机 ComfyUI 工作流；与旧版 dsh-prompt-board 独立、可并存、互不覆盖。需要本机运行 ComfyUI（默认 http://127.0.0.1:8188）。许可证为 MIT + No Capture License (MITNC-1.1)。"
+  },
+  "added": "2027-01-01"
+}
