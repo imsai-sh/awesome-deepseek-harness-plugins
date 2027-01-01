@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "ochprince/model-route/packages/dsh-model-route",
+  "name": "dsh-model-route",
+  "repository": "https://github.com/ochprince/model-route",
+  "category": "model",
+  "description": {
+    "en": "Per-turn model routing and live cost monitoring for DeepSeek Harness: a right-sidebar dashboard compares actual spend against an all-Opus baseline. One bundle with model, judge and price settings in the UI.",
+    "zh": "为 DeepSeek Harness 提供按轮模型路由与实时成本监控：右栏看板对比实际花费与全 Opus 基准。一个包即可使用，模型、判定与单价均在界面配置。"
+  },
+  "added": "2027-01-01"
+}
