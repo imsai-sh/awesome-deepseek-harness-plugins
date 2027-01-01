@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Antipas/undohaven/packages/plugin",
+  "name": "dsh-undohaven",
+  "repository": "https://github.com/Antipas/undohaven",
+  "category": "tools",
+  "description": {
+    "en": "Unofficial third-party plugin that takes AES-256-GCM encrypted snapshots of the dsh home directory, for rollback after accidental deletion, broken-session recovery and migration to another machine.",
+    "zh": "非官方第三方插件：对 dsh 家目录做 AES-256-GCM 加密快照，用于误删后回滚、损坏会话修复和迁移到新机器。"
+  },
+  "added": "2026-12-19"
+}
