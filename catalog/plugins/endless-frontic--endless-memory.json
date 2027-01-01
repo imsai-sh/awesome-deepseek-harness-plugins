@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "endless-frontic/endless-memory",
+  "name": "endless-memory",
+  "repository": "https://github.com/endless-frontic/endless-memory",
+  "category": "memory",
+  "description": {
+    "en": "Session-scoped long-horizon context manager for DSH: editable per-session Markdown notes, background curation and advice, and reversible context pruning whose archived originals stay recoverable. Optional frozen evaluation profiles are selected with ENDLESS_PROFILE/ENDLESS_SUITE.",
+    "zh": "面向 DSH 的会话级长程上下文管理器：按会话维护可编辑 Markdown 笔记，后台整理与建议，并把长历史剪枝为可恢复归档原文的摘要。可通过 ENDLESS_PROFILE/ENDLESS_SUITE 选择冻结评测配置。"
+  },
+  "added": "2026-12-24"
+}
