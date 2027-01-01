@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "OnesZhang/dsh-ongoing-sessions",
+  "name": "dsh-ongoing-sessions",
+  "repository": "https://github.com/OnesZhang/dsh-ongoing-sessions",
+  "category": "ui",
+  "description": {
+    "en": "Adds a collapsible Ongoing sessions section between More and Workspaces in the DSH sidebar. It gathers sessions that need attention, are running, finished but unread, or were recently active (up to five), showing a status dot, workspace label and relative time for each row; clicking a row opens the session.",
+    "zh": "在 DSH 侧边栏的「更多」与「工作区」之间增加可折叠的「进行中会话」分区，汇集需要我处理、正在运行、已完成未读以及近期活跃（最多五条）的会话，每行显示状态点、工作区短标和相对时间，点击即可打开会话。"
+  },
+  "added": "2026-12-22"
+}
