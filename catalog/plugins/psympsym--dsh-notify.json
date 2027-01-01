@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "psympsym/dsh-notify",
+  "name": "dsh-notify",
+  "repository": "https://github.com/psympsym/dsh-notify",
+  "category": "notify",
+  "description": {
+    "en": "Left-sidebar notification center with auto-save, per-channel trigger rules, focus-aware muting, and click-to-jump Windows toast & WAV chime, plus Bark, Feishu, DingTalk, WeCom, and custom JSON webhook delivery.",
+    "zh": "带左侧栏入口的扩展通知中心：支持全自动保存、每渠道独立触发规则、前台聚焦静音、点击 Windows 通知唤醒窗口并跳转会话，以及 Windows 弹窗与提示音、Bark、飞书、钉钉、企业微信和自定义 JSON Webhook 推送。"
+  },
+  "added": "2026-12-10"
+}
