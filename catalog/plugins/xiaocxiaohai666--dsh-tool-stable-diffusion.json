@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "xiaocxiaohai666/dsh-tool-stable-diffusion",
+  "name": "dsh-tool-stable-diffusion",
+  "repository": "https://github.com/xiaocxiaohai666/dsh-tool-stable-diffusion",
+  "category": "tools",
+  "description": {
+    "en": "Model-facing Stable Diffusion tools for the DeepSeek Harness web GUI: generate images with a local AUTOMATIC1111 / Forge WebUI (txt2img, img2img), list and switch checkpoints, and probe the API. Generated PNGs are written to disk, stored as DSH attachments, and served back through a loopback-only route so they render inline in the conversation. Requires a local WebUI started with --api.",
+    "zh": "给 DeepSeek Harness 的模型可调用 Stable Diffusion 工具：对接本机 AUTOMATIC1111 / Forge WebUI 完成文生图、图生图、列出与切换 checkpoint 以及 API 状态探测；生成的 PNG 会落盘、存入 DSH 附件，并通过仅本机可访问的路由在对话内联显示。需要本机以 --api 启动 WebUI。"
+  },
+  "added": "2027-01-01"
+}
