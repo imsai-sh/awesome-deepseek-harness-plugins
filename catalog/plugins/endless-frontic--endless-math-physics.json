@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "endless-frontic/endless-math-physics",
+  "name": "endless-math-physics",
+  "repository": "https://github.com/endless-frontic/endless-math-physics",
+  "category": "skill",
+  "description": {
+    "en": "Self-organizing math, physics, Lean, and research skill library for DSH: 34 authored cards, a session-start router, metadata search, usage audit, human-approved evolution proposals, and an optional read-only bridge to an externally installed skill pack.",
+    "zh": "面向 DSH 的自组织数理技能库：34 张原创技能卡、会话起始路由器、元数据搜索、使用审计、需人工确认的进化提案，以及可选只读接入外部技能包。"
+  },
+  "added": "2026-12-24"
+}
