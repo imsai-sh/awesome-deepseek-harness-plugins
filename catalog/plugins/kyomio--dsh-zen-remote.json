@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "KyoMio/dsh-zen-remote",
+  "name": "dsh-zen-remote",
+  "repository": "https://github.com/KyoMio/dsh-zen-remote",
+  "category": "tools",
+  "description": {
+    "en": "Remote access and end-to-end encrypted multi-machine peer mesh for DeepSeek Harness: control and approve sessions from a mobile PWA with lock-screen Web Push, and share sessions across paired computers, without a public IP on your machines.",
+    "zh": "DeepSeek Harness 的远程访问与端到端加密多机对等组网插件：通过手机 PWA 远程操控和审批会话，支持锁屏 Web Push，可在配对电脑之间共享会话，机器无需公网 IP。"
+  },
+  "added": "2026-12-15"
+}
