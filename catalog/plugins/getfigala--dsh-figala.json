@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "getfigala/dsh-figala",
+  "name": "dsh-figala",
+  "repository": "https://github.com/getfigala/dsh-figala",
+  "category": "tools",
+  "description": {
+    "en": "Deploys a local folder or a GitHub repository to Figala, an app platform in the EU, together with a Postgres database. Contains seven skills and the hosted MCP server; the first deploy works without an account, and a claim link keeps the app.",
+    "zh": "把本地文件夹或 GitHub 仓库部署到 Figala（位于欧盟的应用平台），可同时创建 PostgreSQL 数据库。包含七个技能和托管的 MCP 服务器；首次部署无需账号，之后可通过认领链接保留应用。"
+  },
+  "added": "2027-01-01"
+}
