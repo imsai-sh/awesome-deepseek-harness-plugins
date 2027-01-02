@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "gifts1912/wechat-markdown-article-format-welayout/packages/harness",
+  "name": "dsh-wechat-markdown-article-format-welayout",
+  "repository": "https://github.com/gifts1912/wechat-markdown-article-format-welayout",
+  "category": "tools",
+  "description": {
+    "en": "WeChat Markdown & Article Format · WeLayout. Formats Markdown and Word drafts locally for WeChat Official Accounts with a sidebar preview. Two personal drafts are free. New drafts then require Pro.",
+    "zh": "公众号排版与Markdown转公众号 · WeLayout。在本机将 Markdown 或 Word 稿件排成微信公众号格式，在侧栏预览后复制。个人稿件可免费排 2 篇，之后新稿需 Pro。"
+  },
+  "added": "2026-12-19"
+}
