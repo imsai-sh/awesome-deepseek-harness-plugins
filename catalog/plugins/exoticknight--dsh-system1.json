@@ -5,8 +5,8 @@
   "repository": "https://github.com/exoticknight/dsh-system1",
   "category": "tools",
   "description": {
-    "en": "A typed System One decision service and agent tool for yes/no checks, classification, and scoring in DeepSeek Harness.",
-    "zh": "面向 DeepSeek Harness 的类型安全 System One 判断服务与 Agent 工具，支持是非判断、分类和评分。"
+    "en": "Structured model decisions, evidence localization across text, images and video, and typed text field extraction for DeepSeek Harness agents and plugins. Supported inputs and local or hosted inference depend on the operation and model.",
+    "zh": "为 DeepSeek Harness 的 Agent 和插件提供结构化决策（分类、选择和评分）、证据定位（文本、图像和视频）及文本字段提取。支持本地和托管模型，输入能力及推理位置因操作和模型而异。"
   },
   "added": "2026-10-15"
 }
