@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "fubai-fenzhi/dsh-qqmail",
+  "name": "dsh-qqmail",
+  "repository": "https://github.com/fubai-fenzhi/dsh-qqmail",
+  "category": "tools",
+  "description": {
+    "en": "Unified mailbox entry for QQ Mail, 139 and more: see what arrived in each box, separate ads from real mail, and get a daily digest.",
+    "zh": "多邮箱统一入口（QQ / 139 等）：看每个邮箱来了什么、区分广告与真邮件，并生成每日摘要。"
+  },
+  "added": "2026-12-19"
+}
