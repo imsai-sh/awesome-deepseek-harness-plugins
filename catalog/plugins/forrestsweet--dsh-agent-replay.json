@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "forrestsweet/dsh-agent-replay",
+  "name": "dsh-agent-replay",
+  "repository": "https://github.com/forrestsweet/dsh-agent-replay",
+  "category": "session",
+  "description": {
+    "en": "Adds a native session replay view to DeepSeek Harness and exports recorded messages, tool calls, commands, errors, and durations as a self-contained interactive HTML file. Share exports exclude system/context events and apply automatic redaction for common user paths and credentials.",
+    "zh": "为 DeepSeek Harness 增加原生会话回放视图，并将记录的消息、工具调用、命令、错误和耗时导出为独立、可交互的 HTML 文件；分享导出会排除系统/上下文事件，并自动脱敏常见用户路径和凭据。"
+  },
+  "added": "2027-01-01"
+}
