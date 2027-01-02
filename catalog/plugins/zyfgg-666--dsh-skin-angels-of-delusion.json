@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "zyfgg-666/dsh-skin-angels-of-delusion",
+  "name": "dsh-skin-angels-of-delusion",
+  "repository": "https://github.com/zyfgg-666/dsh-skin-angels-of-delusion",
+  "category": "theme",
+  "description": {
+    "en": "Zenless Zone Zero Angels of Delusion skin: three selectable component styles (New Eridu Street / Angels Vinyl / Manga Panels), 9 official wallpapers + 3 dynamic EP wallpapers, 39 official stickers with full-window DIY collage, pull-cord support board showing round cost + DeepSeek balance.",
+    "zh": "绝区零妄想天使皮肤：三套组件样式自选（新艾利都街头/天使唱片/漫画分镜）、9 张官方壁纸+3 张动态壁纸、39 张官方贴纸全窗 DIY 拼贴、提拉灯拉绳应援看板显示本轮花费与 DeepSeek 余额。"
+  },
+  "added": "2027-01-03"
+}
