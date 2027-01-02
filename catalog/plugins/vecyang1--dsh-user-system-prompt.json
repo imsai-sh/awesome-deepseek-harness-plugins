@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "vecyang1/dsh-user-system-prompt",
+  "name": "dsh-user-system-prompt",
+  "repository": "https://github.com/vecyang1/dsh-user-system-prompt",
+  "category": "ui",
+  "description": {
+    "en": "Adds a global System prompt field to Settings → General. The saved text is appended to every agent's system prompt, including subagents, and re-read at each model step; presets with a complete prompt still take precedence. Values are profile-scoped, stored by Host settings, and limited to 16,000 UTF-16 code units.",
+    "zh": "在“设置 → 通用设置”中增加全局“系统提示词”输入框。保存的文字会追加到所有 Agent（含子 Agent）的系统提示词之后，并在每个模型步骤重新读取；定义了完整系统提示词的预设仍优先。配置按 profile 保存，由 Host 设置持久化，最长 16,000 个 UTF-16 code unit。"
+  },
+  "added": "2026-12-17"
+}
