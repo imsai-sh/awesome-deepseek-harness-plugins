@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Songsong13667288759/t0mua",
+  "name": "t0mua",
+  "repository": "https://github.com/Songsong13667288759/t0mua",
+  "category": "tools",
+  "description": {
+    "en": "T0Mua offline local developer-assistant bundle for DeepSeek Harness: 4 read-only tools to list, verify and serve-check two bundled rev108 T10 product pages and read the current honesty boundary. Python 3 stdlib only, zero network, zero credentials, zero telemetry.",
+    "zh": "T0Mua 本地离线开发者助理包：4 个只读工具，列举、核验与预览自检两款内置 rev108 T10 产品页，并读取现行诚实边界；仅用 Python 3 标准库，零网络、零凭据、零遥测。"
+  },
+  "added": "2027-01-01"
+}
