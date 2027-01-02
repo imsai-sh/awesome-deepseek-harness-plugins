@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "sidleo/dsh-desktop-mobile-remote",
+  "name": "dsh-desktop-mobile-remote",
+  "repository": "https://github.com/sidleo/dsh-desktop-mobile-remote",
+  "category": "tools",
+  "description": {
+    "en": "Brings DSH's official remote connection into the DSH Desktop window with QR login, pairing approval and device management, plus a fixed HTTPS mobile entry and validated forms for remote-connection and deployment settings. The fixed public entry requires your own TLS certificate and raw-TCP tunnel; an optional LAN HTTP entry or LAN-only mode is also available (no certificate; trusted local networks only). Does not create tunnels or issue certificates.",
+    "zh": "把 DSH 官方远程连接带回 DSH Desktop 窗口，提供二维码登录、配对审批、设备管理、固定 HTTPS 手机入口，以及远程连接与部署参数的校验表单。公网固定入口需自备 TLS 证书和原始 TCP 隧道；另可选局域网 HTTP 入口或仅局域网模式（无需证书，仅适合可信局域网）。插件不创建隧道或申请证书。"
+  },
+  "added": "2026-12-28"
+}
