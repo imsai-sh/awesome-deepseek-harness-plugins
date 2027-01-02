@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "lizhijie429/dsh-task-notifier",
+  "name": "dsh-task-notifier",
+  "repository": "https://github.com/lizhijie429/dsh-task-notifier",
+  "category": "notify",
+  "description": {
+    "en": "Host plugin that turns DSH turn outcomes, pending approvals, user questions and plan reviews into desktop notifications, and sends an automatic continue after a failed network or model request.",
+    "zh": "宿主插件：把 DSH 回合结果、待审批、用户提问与计划审查转为桌面通知，并在网络或模型请求失败后自动发送「继续」。"
+  },
+  "added": "2026-12-19"
+}
