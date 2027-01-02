@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "fubai-fenzhi/dsh-session-admin",
+  "name": "dsh-session-admin",
+  "repository": "https://github.com/fubai-fenzhi/dsh-session-admin",
+  "category": "tools",
+  "description": {
+    "en": "Session admin for DSH: rename and archive sessions, and clean up stale ones.",
+    "zh": "DSH 会话管理：会话改名、归档与僵尸会话清理。"
+  },
+  "added": "2026-12-19"
+}
