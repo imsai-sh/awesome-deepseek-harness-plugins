@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "niltavi/niltavi-dsh-theme",
+  "name": "niltavi-dsh-theme",
+  "repository": "https://github.com/niltavi/niltavi-dsh-theme",
+  "category": "theme",
+  "description": {
+    "en": "Colour theme for DeepSeek Harness in the Niltavi palette: warm paper and ink in light mode, night blue in dark mode, following the system appearance, with a solid macOS sidebar. Uses the official theme token API; layout and behaviour are unchanged.",
+    "zh": "DeepSeek Harness 的 Niltavi 配色主题：浅色为暖纸色配墨绿，深色为夜蓝，跟随系统明暗切换，macOS 侧边栏改为实色。通过官方主题 token 接口实现，不改布局和功能。"
+  },
+  "added": "2026-12-12"
+}
