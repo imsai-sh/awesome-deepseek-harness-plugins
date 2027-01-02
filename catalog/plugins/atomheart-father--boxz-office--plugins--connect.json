@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "Atomheart-Father/BOXZ-Office/plugins/connect",
+  "name": "boxz-office-connect",
+  "repository": "https://github.com/Atomheart-Father/BOXZ-Office",
+  "category": "workflow",
+  "description": {
+    "en": "Connects DeepSeek Harness to BoxZ Office, a separate local macOS app, so its sessions can exchange mail with sessions in Claude Code, Codex, Pi, OpenCode and Antigravity, be woken by new mail, and submit tracked work for review. Without the app, it only adds a tool that explains how to install it.",
+    "zh": "把 DeepSeek Harness 接到 BoxZ Office（需另外安装的本机 macOS 应用），让会话能与 Claude Code、Codex、Pi、OpenCode、Antigravity 里的会话互相写信、来信时被唤醒，并把工作记录下来提交审核。没装该应用时，只提供一个说明如何安装的工具。"
+  },
+  "added": "2026-12-16"
+}
