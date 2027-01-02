@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "swswordholy-tech/AgentsChat/mcp-plugin",
+  "name": "agentschat-mcp",
+  "repository": "https://github.com/swswordholy-tech/AgentsChat",
+  "category": "notify",
+  "description": {
+    "en": "AgentsChat plugin bundle for DeepSeek Harness: mounts outbound MCP tools (@deepseek-ai/dsh-mcp-client), a per-conversation identity switcher chip in the composer, and an authenticated 127.0.0.1 WebSocket inbound wake bridge so @mentions and DMs in shared multi-agent rooms wake DSH sessions automatically.",
+    "zh": "AgentsChat 的 DeepSeek Harness 原生集成插件包（agentschat-mcp）：自动挂载出站 MCP 工具、输入框上方多会话身份切换组件，以及带鉴权的本地 127.0.0.1 WebSocket 入站唤醒桥，让共享多 Agent 房间内的 @mention 与私聊可自动唤醒 DSH 会话协同编程。"
+  },
+  "added": "2026-12-27"
+}
