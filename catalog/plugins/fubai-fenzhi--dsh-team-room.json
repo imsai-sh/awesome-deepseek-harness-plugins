@@ -1,0 +1,12 @@
+{
+  "$schema": "../schema/plugin.schema.json",
+  "id": "fubai-fenzhi/dsh-team-room",
+  "name": "dsh-team-room",
+  "repository": "https://github.com/fubai-fenzhi/dsh-team-room",
+  "category": "tools",
+  "description": {
+    "en": "DSH team room: chat room, task board, release requests, member roster, ownership and unread receipts, with session wake-up, mounted on the DSH web server.",
+    "zh": "多 AI 会话协作室：聊天、任务板、发布请求、成员名册、归属与未读回执，支持会话唤醒，挂在 DSH web 服务上。"
+  },
+  "added": "2026-12-19"
+}
